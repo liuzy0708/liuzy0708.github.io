@@ -1,104 +1,81 @@
-
-<h1 id="research"></h1>
-
-<h2 style="margin: 60px 0px 10px;">📚 Research</h2>
-
-<div style="background: #f8f9fa; padding: 20px; border-radius: 10px; margin-bottom: 20px;">
-  <h3 style="color: #667eea; margin-top: 0; border-bottom: 2px solid #667eea; padding-bottom: 10px; font-size: 20px;">
-    🔬 Research Fields
-  </h3>
-  
-  <div style="margin-bottom: 25px;">
-    <h4 style="color: #2c3e50; margin: 15px 0 10px 0; font-size: 20px;">
-      Safety-guaranteed Control for Embodied Intelligent Systems in Dynamic Environments
-    </h4>
-    <ul style="line-height: 1.8; color: #555; font-size: 20px;">
-      <li>Learning for UAV attitude control</li>
-      <li>Vision-language-safe action models for embodied artificial intelligence</li>
-      <li>Safe robotic manipulator teleoperation in dynamic environments</li>
-    </ul>
+<section id="research" class="content-section">
+  <div class="section-head">
+    <h2 class="section-title"><i class="fa-solid fa-microscope section-icon"></i>Research</h2>
   </div>
 
-  <div style="margin-bottom: 25px;">
-    <h4 style="color: #2c3e50; margin: 15px 0 10px 0; font-size: 20px;">
-      Real-time Safety Assessment of Dynamic Systems in Non-stationary Environment
-    </h4>
-    <ul style="line-height: 1.8; color: #555; font-size: 20px;">
-      <li>Online active learning methods and their optimization</li>
-      <li>Detection and adaptation methods of concept drift</li>
-      <li>Vision-language model-based safety assessment for industrial inspection</li>
-    </ul>
-  </div>
-
-  <div style="margin-bottom: 10px;">
-    <h4 style="color: #2c3e50; margin: 15px 0 10px 0; font-size: 20px;">
-      Multi-mode Fault Diagnosis of Dynamic Systems under Variable Operating Modes
-    </h4>
-    <ul style="line-height: 1.8; color: #555; font-size: 20px;">
-      <li>Online semi-supervised learning methods and their optimization</li>
-      <li>Imbalance problem in the framework of online learning</li>
-      <li>Explainable artificial intelligence</li>
-    </ul>
-  </div>
-</div>
-
-<div style="background: #fff; padding: 20px; border: 1px solid #e0e0e0; border-radius: 10px; margin-bottom: 20px;">
-  <h3 style="color: #667eea; margin-top: 0; border-bottom: 2px solid #667eea; padding-bottom: 10px; font-size: 20px;">
-    💼 Research Projects
-  </h3>
-  <ul style="line-height: 2; color: #555; font-size: 20px;">
-    <li><strong>National Natural Science Foundation of China (for Ph.D. Candidate)</strong> under Grant 624B2087 <em>(Host)</em></li>
-      <li><strong>Innovative Entrepreneurial Training Plan Program of College Students</strong> in Chongqing <em>(Host)</em></li>
-    <li><strong>National Natural Science Foundation of China</strong> under Grant 61573290, 61503237, 61733009, 61973332 <em>(Participant)</em></li>
-    <li><strong>National Key Research and Development Program of China</strong> under Grant 2017YFA0700300 <em>(Participant)</em></li>
-    <li><strong>Key Project from Natural Science Foundation of Guangdong Province</strong> under Grant 2018B030311054 <em>(Participant)</em></li>
-  </ul>
-</div>
-
-<div style="background: linear-gradient(135deg, #667eea15 0%, #764ba215 100%); padding: 20px; border-radius: 10px;">
-  <h3 style="color: #667eea; margin-top: 0; border-bottom: 2px solid #667eea; padding-bottom: 10px; font-size: 20px;">
-    📈 Research Statistics
-  </h3>
-  <div style="display: flex; gap: 30px; flex-wrap: wrap;">
-    <div style="flex: 1; min-width: 200px;">
-      <p style="font-size: 20px; color: #555; margin: 10px 0 5px 0; font-weight: 600;">
-         Google Citation:
-      </p>
-      <strong>
-        <a style="color:#e74d3c; font-weight:600; font-size: 28px;" href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=sRkvMF8AAAAJ&citation_for_view=sRkvMF8AAAAJ:zYLM7Y9cAGgC">
-          <i id="total_citation_mtl">200+</i>
-        </a>
-      </strong>
+  <div class="impact-panel">
+    <div class="impact-header">
+      <div>
+        <h3 class="panel-title"><i class="fa-solid fa-chart-column"></i> Research Impact</h3>
+        <p class="panel-desc">Auto-synced from Google Scholar · <span id="gsUpdatedDate">Synced Dec. 2026</span></p>
+      </div>
+      <a class="panel-link" href="{{ site.google_scholar }}" target="_blank" rel="noopener">
+        View Google Scholar <i class="fa-solid fa-arrow-up-right-from-square"></i>
+      </a>
     </div>
-    <div style="flex: 1; min-width: 200px;">
-      <p style="font-size: 20px; color: #555; margin: 10px 0 5px 0; font-weight: 600;">
-         H-index:
-      </p>
-      <strong>
-        <a style="color:#e74d3c; font-weight:600; font-size: 28px;" href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=sRkvMF8AAAAJ&citation_for_view=sRkvMF8AAAAJ:zYLM7Y9cAGgC">
-          <i id="totalHindex_mtl"></i>
+
+    <div class="impact-grid">
+      <div class="impact-stats">
+        <a class="stat-tile" href="{{ site.google_scholar }}" target="_blank" rel="noopener">
+          <span class="stat-label">Total Citations</span>
+          <span class="stat-value" data-gs-stat="citedby">1,273</span>
+          <span class="stat-sub">5-year: <strong data-gs-stat="citedby5y">1,249</strong></span>
         </a>
-      </strong>
-    </div>
-    <div style="flex: 1; min-width: 200px;">
-      <p style="font-size: 20px; color: #555; margin: 10px 0 5px 0; font-weight: 600;">
-         i10-index:
-      </p>
-      <strong>
-        <a style="color:#e74d3c; font-weight:600; font-size: 28px;" href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=sRkvMF8AAAAJ&citation_for_view=sRkvMF8AAAAJ:zYLM7Y9cAGgC">
-          <i id="i10index_mtl"></i>
+        <a class="stat-tile" href="{{ site.google_scholar }}" target="_blank" rel="noopener">
+          <span class="stat-label">h-index</span>
+          <span class="stat-value" data-gs-stat="hindex">22</span>
+          <span class="stat-sub">5-year: <strong data-gs-stat="hindex5y">21</strong></span>
         </a>
-      </strong>
+        <a class="stat-tile" href="{{ site.google_scholar }}" target="_blank" rel="noopener">
+          <span class="stat-label">i10-index</span>
+          <span class="stat-value" data-gs-stat="i10index">31</span>
+          <span class="stat-sub">5-year: <strong data-gs-stat="i10index5y">31</strong></span>
+        </a>
+      </div>
+
+      <div class="impact-chart-wrap">
+        <div class="chart-head">
+          <span class="chart-title">Citations per Year</span>
+          <span class="chart-hover-val" id="chartHoverVal">2019 – 2026</span>
+        </div>
+        <div class="citation-chart" id="citationChart" aria-label="Google Scholar citations per year"></div>
+      </div>
     </div>
   </div>
-</div>
 
-<script>
-    $(document).ready(function () {
-        $.getJSON("https://raw.githubusercontent.com/liuzy0708/liuzy0708.github.io/main/google_scholar_crawler/results/gs_data.json", function (data) {
-            document.getElementById('total_citation_mtl').textContent = data['citedby'];
-            document.getElementById('totalHindex_mtl').textContent = data['hindex'];
-            document.getElementById('i10index_mtl').textContent = data['i10index'];
-        });
-    });
-</script>
+  <div class="projects-panel">
+    <h3 class="panel-title"><i class="fa-solid fa-diagram-project"></i> Funded Research Projects</h3>
+    <ul class="project-list">
+      <li>
+        <span class="role-badge role-host">Host / PI</span>
+        <div class="project-text">
+          <strong>National Natural Science Foundation of China (NSFC Young Student Basic Research Program for Ph.D. Candidates)</strong>, Grant No. 624B2087
+        </div>
+      </li>
+      <li>
+        <span class="role-badge role-host">Host / PI</span>
+        <div class="project-text">
+          <strong>Innovative Entrepreneurial Training Plan Program of College Students</strong>, Chongqing
+        </div>
+      </li>
+      <li>
+        <span class="role-badge role-part">Participant</span>
+        <div class="project-text">
+          <strong>National Natural Science Foundation of China (NSFC)</strong>, Grant Nos. 61573290, 61503237, 61733009, 61973332
+        </div>
+      </li>
+      <li>
+        <span class="role-badge role-part">Participant</span>
+        <div class="project-text">
+          <strong>National Key Research and Development Program of China</strong>, Grant No. 2017YFA0700300
+        </div>
+      </li>
+      <li>
+        <span class="role-badge role-part">Participant</span>
+        <div class="project-text">
+          <strong>Key Project from Natural Science Foundation of Guangdong Province</strong>, Grant No. 2018B030311054
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>

@@ -1,32 +1,30 @@
 main:
-
-  - title: "Contact"
-    url: ./#contact 
-    right: true 
-
-  - title: "Life"
-    url: ./#life
-
-  - title: "Resources"
-    url: ./#resources
-
-  - title: "Publications"
-    url: ./#publications
-
-  - title: "Services"
-    url: ./#services
-
-  - title: "Honors"
-    url: ./#honors
-
-  - title: "News"
-    url: ./#news
-
-  - title: "Research"
-    url: ./#research
+  - title: "About"
+    url: "#about-me"
 
   - title: "Experience"
-    url: ./#education
+    url: "#education"
 
-  - title: "About Me"
-    url: ./#about-me
+  - title: "Research"
+    url: "#research"
+
+  - title: "News"
+    url: "#news"
+
+  - title: "Publications"
+    url: "#publications"
+
+  - title: "Resources"
+    url: "#resources"
+
+  - title: "Honors"
+    url: "#honors"
+
+  - title: "Services"
+    url: "#services"
+
+  - title: "Life"
+    url: "#life"
+
+  - title: "Contact"
+    url: "#contact"

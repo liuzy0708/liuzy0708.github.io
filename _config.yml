@@ -1,25 +1,24 @@
 # Basic Information 
 title: Zeyi Liu
-position: Ph.D. Candidate
+position: Shuimu Tsinghua Scholar (Postdoc)
+department: Department of Automation
 affiliation: Tsinghua University
 affiliation_link: https://www.tsinghua.edu.cn
 affiliation_logo: ./assets/img/logo.svg
 email: liuzy21@mails.tsinghua.edu.cn
+location: Beijing, China
 
 # Search Engine Optimization (SEO)
-keywords: Samlzy, Liu Zeyi
+keywords: Samlzy, Liu Zeyi, Zeyi Liu, Tsinghua University, Safety Assessment, Safety Control, Online Learning, Fault Diagnosis
 canonical: https://liuzy0708.com
-description: Zeyi Liu is currenetly a Ph.D. Candidate with the Department of Automation, Tsinghua University.
+description: Zeyi Liu is a Shuimu Tsinghua Scholar (Postdoctoral Fellow) with the Department of Automation, Tsinghua University.
 
 # The option is used to show the last update time.
 enable_last_update: true
 
 # Links
-google_scholar: https://scholar.google.com/citations?user=sRkvMF8AAAAJ&hl=zh-CN
-#cv_link: ./assets/img/tsinghua_logo.svg
+google_scholar: https://scholar.google.com/citations?user=sRkvMF8AAAAJ&hl=en
 github_link: https://github.com/liuzy0708
-# linkedin: https://www.linkedin.com/
-# twitter: https://twitter.com/
 orcid: https://orcid.org/0000-0003-2177-8906
 dblp: https://dblp.org/pid/42/6886-1.html
 
@@ -29,16 +28,12 @@ favicon: ./assets/img/logo_yuan.svg
 favicon_dark: ./assets/img/logo_yuan.svg
 
 # Footnotes
-footnote: Please feel free to contact and discuss with me.
+footnote: Open to academic discussions and research collaborations — feel free to reach out.
 footnote_link: mailto:liuzy21@mails.tsinghua.edu.cn
-
-# Analytics
-# Please remove the following lines about analytics services if you fork my project. 
-# Otherwise, the analytics information of your website will be recorded to my ClustrMaps accounts.
-# clustrmaps_id: l3lesztPwCz-uXlzFI1Lt9SB3Ctz-pBQuMdYqnD0Ul8
 
 # The following files will be removed from the generated website.
 exclude:
+  - _backup_v1
   - build.sh
   - Gemfile
   - Gemfile.lock

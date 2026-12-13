@@ -1,72 +1,149 @@
-<h1 id="news"></h1>
+<section id="news" class="content-section">
+  <div class="section-head">
+    <h2 class="section-title"><i class="fa-regular fa-newspaper section-icon"></i>News</h2>
+  </div>
 
-<h2 style="margin: 60px 0px 10px;">📰 News</h2>
+  <div class="news-card">
+    <ul class="news-list">
+      <li>
+        <span class="news-date">2026.11</span>
+        <span class="news-tag tag-milestone">Milestone</span>
+        <span class="news-text">Google Scholar citations reached <strong>1,200+</strong>.</span>
+      </li>
+      <li>
+        <span class="news-date">2026.10</span>
+        <span class="news-tag tag-paper">Paper</span>
+        <span class="news-text">One paper on latency-aware adaptive learning was accepted by <a href="https://ieeexplore.ieee.org/abstract/document/11733563/" target="_blank" rel="noopener"><strong>IEEE TPAMI</strong></a>.</span>
+      </li>
+      <li>
+        <span class="news-date">2026.10</span>
+        <span class="news-tag tag-award">Award</span>
+        <span class="news-text">Awarded the <strong>First-Prize Scholarship</strong> of Tsinghua University.</span>
+      </li>
+      <li>
+        <span class="news-date">2026.07</span>
+        <span class="news-tag tag-paper">Paper</span>
+        <span class="news-text"><strong>InspecSafe-V1</strong> was accepted by <a href="https://www.nature.com/articles/s41597-026-07796-x" target="_blank" rel="noopener"><strong>Scientific Data</strong></a> (Nature Portfolio).</span>
+      </li>
+      <li>
+        <span class="news-date">2026.07</span>
+        <span class="news-tag tag-milestone">Milestone</span>
+        <span class="news-text">Google Scholar citations surpassed <strong>1,000</strong>.</span>
+      </li>
+      <li>
+        <span class="news-date">2026.06</span>
+        <span class="news-tag tag-paper">Paper</span>
+        <span class="news-text"><strong>VLSA (AEGIS)</strong> was accepted by <a href="https://2026.ieee-iros.org" target="_blank" rel="noopener"><strong>IROS 2026</strong></a>, and one paper was accepted by <a href="https://ieeexplore.ieee.org/abstract/document/11574909" target="_blank" rel="noopener"><strong>IEEE TMECH</strong></a>.</span>
+      </li>
+      <li>
+        <span class="news-date">2026.03</span>
+        <span class="news-tag tag-paper">Paper</span>
+        <span class="news-text"><strong>MCC5-THU Motor</strong> benchmark dataset paper was accepted by <a href="https://www.sciencedirect.com/science/article/pii/S2352340926001368" target="_blank" rel="noopener"><strong>Data in Brief</strong></a>.</span>
+      </li>
+      <li>
+        <span class="news-date">2026.01</span>
+        <span class="news-tag tag-oss">Open Source</span>
+        <span class="news-text">Officially open-sourced the <strong>InspecSafe-V1</strong> and <strong>MCC5-THU Motor</strong> benchmark datasets.</span>
+      </li>
+      <li>
+        <span class="news-date">2025.12</span>
+        <span class="news-tag tag-award">Award</span>
+        <span class="news-text">Awarded the <strong>Jiang Nanxiang Scholarship</strong> of Tsinghua University, and open-sourced the <strong>SafeLIBERO</strong> benchmark.</span>
+      </li>
+      <li>
+        <span class="news-date">2025.10</span>
+        <span class="news-tag tag-award">Award</span>
+        <span class="news-text">Received the <strong>National Scholarship</strong> of P. R. China for Graduate Students.</span>
+      </li>
 
-<div style="background: #fff; border: 1px solid #e0e0e0; border-radius: 10px; padding: 20px; max-height: 500px; overflow-y: auto;">
-<ul style="line-height: 2; color: #555;">
+      <!-- Collapsible earlier updates -->
+      <li class="news-extra is-hidden">
+        <span class="news-date">2025.09</span>
+        <span class="news-tag tag-paper">Paper</span>
+        <span class="news-text">Three papers were accepted by <a href="https://fdd2025.aconf.org" target="_blank" rel="noopener"><strong>CAA SAFEPROCESS 2025</strong></a> (two Best Paper Finalists).</span>
+      </li>
+      <li class="news-extra is-hidden">
+        <span class="news-date">2025.07</span>
+        <span class="news-tag tag-paper">Paper</span>
+        <span class="news-text">One review paper on incremental learning fault diagnosis was accepted by <a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11104131" target="_blank" rel="noopener"><strong>IEEE TCYB</strong></a>.</span>
+      </li>
+      <li class="news-extra is-hidden">
+        <span class="news-date">2025.05</span>
+        <span class="news-tag tag-paper">Paper</span>
+        <span class="news-text">One survey paper on multi-condition fault diagnosis was accepted by <a href="https://ieeexplore.ieee.org/abstract/document/11007216" target="_blank" rel="noopener"><strong>IEEE TASE</strong></a>.</span>
+      </li>
+      <li class="news-extra is-hidden">
+        <span class="news-date">2025.04</span>
+        <span class="news-tag tag-paper">Paper</span>
+        <span class="news-text">One paper was accepted by <a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11008714" target="_blank" rel="noopener"><strong>IEEE TNNLS</strong></a>.</span>
+      </li>
+      <li class="news-extra is-hidden">
+        <span class="news-date">2025.03</span>
+        <span class="news-tag tag-paper">Paper</span>
+        <span class="news-text">Google Scholar citations reached <strong>500</strong>, and one paper was accepted by <a href="https://www.sciencedirect.com/science/article/abs/pii/S0925231225008094" target="_blank" rel="noopener"><strong>Neurocomputing</strong></a>.</span>
+      </li>
+      <li class="news-extra is-hidden">
+        <span class="news-date">2024.12</span>
+        <span class="news-tag tag-grant">Grant</span>
+        <span class="news-text">Funded by the <strong>NSFC Young Student Basic Research Program (for Ph.D. Candidates)</strong>; received Tsinghua <strong>First-Prize Scholarship</strong>; two papers accepted by <strong>IEEE TAI</strong> and <strong>EJOR</strong>.</span>
+      </li>
+      <li class="news-extra is-hidden">
+        <span class="news-date">2024.10</span>
+        <span class="news-tag tag-paper">Paper</span>
+        <span class="news-text">One paper was accepted by <a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10750900" target="_blank" rel="noopener"><strong>IEEE TKDE</strong></a>.</span>
+      </li>
+      <li class="news-extra is-hidden">
+        <span class="news-date">2024.07</span>
+        <span class="news-tag tag-paper">Paper</span>
+        <span class="news-text">One survey paper was accepted by <a href="http://www.aas.net.cn/cn/article/doi/10.16383/j.aas.c240096" target="_blank" rel="noopener"><strong>Acta Automatica Sinica</strong></a>, and one paper accepted by <strong>IEEE TICPS</strong>.</span>
+      </li>
+      <li class="news-extra is-hidden">
+        <span class="news-date">2024.05</span>
+        <span class="news-tag tag-paper">Paper</span>
+        <span class="news-text">Three papers were accepted by <strong>IEEE TASE</strong>, <strong>IEEE TIM</strong>, and <strong>CPCC 2024</strong>.</span>
+      </li>
+      <li class="news-extra is-hidden">
+        <span class="news-date">2024.02</span>
+        <span class="news-tag tag-paper">Paper</span>
+        <span class="news-text">Two papers were accepted by <strong>IEEE TNNLS</strong> (Feb.) and <strong>IEEE TETCI</strong> (Jan.).</span>
+      </li>
+      <li class="news-extra is-hidden">
+        <span class="news-date">2023.12</span>
+        <span class="news-tag tag-award">Award</span>
+        <span class="news-text">Honored as <strong>Outstanding Doctoral Candidate of BAA</strong>.</span>
+      </li>
+      <li class="news-extra is-hidden">
+        <span class="news-date">2023.10</span>
+        <span class="news-tag tag-award">Award</span>
+        <span class="news-text">Received the <strong>National Scholarship</strong> for Graduate Students; papers accepted by <strong>IEEE TCYB</strong>, <strong>IEEE TII</strong>, <strong>IEEE TASE</strong>, <strong>IEEE TR</strong>, and <strong>IEEE TSMCA</strong> (Sept.–Nov. 2023).</span>
+      </li>
+      <li class="news-extra is-hidden">
+        <span class="news-date">2023.08</span>
+        <span class="news-tag tag-award">Activity</span>
+        <span class="news-text">Completed Tsinghua Social Practice (<a href="https://www.sohu.com/a/710990497_120972834" target="_blank" rel="noopener">story</a>) and received the <strong>Social Practice Scholarship</strong>.</span>
+      </li>
+      <li class="news-extra is-hidden">
+        <span class="news-date">2023.04</span>
+        <span class="news-tag tag-paper">Paper</span>
+        <span class="news-text">Papers accepted by <strong>IEEE TNNLS</strong>, <strong>CAA SAFEPROCESS 2023</strong>, <strong>CPCC 2023</strong>, <strong>IEEE TIM</strong>, and <strong>IEEE TITS</strong> (Apr.–Jul. 2023).</span>
+      </li>
+      <li class="news-extra is-hidden">
+        <span class="news-date">2022.10</span>
+        <span class="news-tag tag-award">Award</span>
+        <span class="news-text">Received the <strong>National Scholarship</strong> for Graduate Students; papers accepted by <strong>IEEE TNNLS</strong>, <strong>IEEE TCST</strong>, <strong>S-CUBE 2022</strong>, and <strong>CPCC 2022</strong>.</span>
+      </li>
+      <li class="news-extra is-hidden">
+        <span class="news-date">2021.08</span>
+        <span class="news-tag tag-paper">Paper</span>
+        <span class="news-text">One paper was accepted by <strong>IEEE TIM</strong>.</span>
+      </li>
+    </ul>
 
-<li><strong style="color: #667eea;">[Nov. 2026]</strong> The personal Google Scholar citations has reached <strong>1200</strong>.</li>
-<li><strong style="color: #667eea;">[Oct. 2026]</strong> Fortunate to receive the <strong>First-Prize Scholarship</strong> of Tsinghua University.</li>
-<li><strong style="color: #667eea;">[Oct. 2026]</strong> One paper has been accepted by <a href="https://ieeexplore.ieee.org/abstract/document/11733563/" style="color: #667eea; text-decoration: none;">IEEE TPAMI</a>.</li>
-<li><strong style="color: #667eea;">[Sep. 2026]</strong> The personal Google Scholar citations has reached <strong>1100</strong>.</li>
-<li><strong style="color: #667eea;">[Jul. 2026]</strong> The personal Google Scholar citations has reached <strong>1000</strong>.</li>
-<li><strong style="color: #667eea;">[Jul. 2026]</strong> <strong>InspecSafe-V1</strong> has been accepted by <a href="https://www.nature.com/sdata/" style="color: #667eea; text-decoration: none;">Scientific Data</a>.</li> 
-<li><strong style="color: #667eea;">[Jun. 2026]</strong> <strong>AEGIS</strong> has been accepted by <a href="https://2026.ieee-iros.org" style="color: #667eea; text-decoration: none;">IROS 2026</a>.</li>
-<li><strong style="color: #667eea;">[Jun. 2026]</strong> One paper has been accepted by <a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=3516" style="color: #667eea; text-decoration: none;">IEEE TMECH</a>.</li>
-<li><strong style="color: #667eea;">[May. 2026]</strong> The personal Google Scholar citations has reached <strong>900</strong>.</li>
-<li><strong style="color: #667eea;">[Mar. 2026]</strong> <strong>MCC5-THU Motor</strong> has been accepted by <a href="https://www.sciencedirect.com/journal/data-in-brief" style="color: #667eea; text-decoration: none;">DIB</a>.</li>
-<li><strong style="color: #667eea;">[Feb. 2026]</strong> The personal Google Scholar citations has reached <strong>800</strong>.</li>
-<li><strong style="color: #667eea;">[Jan. 2026]</strong> We have officially open-sourced the <strong>InspecSafe-V1</strong> benchmark dataset.</li>
-<li><strong style="color: #667eea;">[Jan. 2026]</strong> We have officially open-sourced the <strong>MCC5-THU Motor</strong> benchmark dataset.</li>
-<li><strong style="color: #667eea;">[Dec. 2025]</strong> The personal Google Scholar citations has reached <strong>700</strong>.</li>
-<li><strong style="color: #667eea;">[Dec. 2025]</strong> We have officially open-sourced the <strong>SafeLIBERO</strong> benchmark dataset.</li>
-<li><strong style="color: #667eea;">[Dec. 2025]</strong> Fortunate to receive <strong>Jiang Nanxiang Scholarship</strong> of Tsinghua University.</li>
-<li><strong style="color: #667eea;">[Oct. 2025]</strong> Fortunate to receive <strong>National Scholarship</strong> of P. R. China for Graduates.</li>
-<li><strong style="color: #667eea;">[Sep. 2025]</strong> Three papers have been accepted by <a href="https://fdd2025.aconf.org" style="color: #667eea; text-decoration: none;">CAA SAFEPROCESS 2025</a>.</li>
-<li><strong style="color: #667eea;">[Aug. 2025]</strong> The personal Google Scholar citations has reached <strong>600</strong>.</li>
-<li><strong style="color: #667eea;">[Jul. 2025]</strong> One paper has been accepted by <a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6221036" style="color: #667eea; text-decoration: none;">IEEE TCYB</a>.</li>
-<li><strong style="color: #667eea;">[May. 2025]</strong> One survey paper has been accepted by <a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=8856" style="color: #667eea; text-decoration: none;">IEEE TASE</a>.</li>
-<li><strong style="color: #667eea;">[Apr. 2025]</strong> One paper has been accepted by <a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=5962385" style="color: #667eea; text-decoration: none;">IEEE TNNLS</a>.</li>
-<li><strong style="color: #667eea;">[Mar. 2025]</strong> The personal Google Scholar citations has reached <strong>500</strong>.</li>
-<li><strong style="color: #667eea;">[Mar. 2025]</strong> One paper has been accepted by <a href="https://www.sciencedirect.com/journal/neurocomputing" style="color: #667eea; text-decoration: none;">Neurocomputing</a>.</li>
-<li><a href="javascript:toggle_vis('newsmore')" style="color: #667eea; font-weight: 600; text-decoration: none; border-bottom: 2px solid #667eea;">▼ Show more</a></li>
-<div id="newsmore" style="display:none"> 
-<li><strong style="color: #667eea;">[Dec. 2024]</strong> One paper has been accepted by <a href="https://xplorestaging.ieee.org/xpl/RecentIssue.jsp?punumber=9078688" style="color: #667eea; text-decoration: none;">IEEE TAI</a>.</li>
-<li><strong style="color: #667eea;">[Dec. 2024]</strong> One survey paper has been accepted by <a href="https://www.sciencedirect.com/journal/european-journal-of-operational-research" style="color: #667eea; text-decoration: none;">EJOR</a>.</li>
-<li><strong style="color: #667eea;">[Dec. 2024]</strong> Fortunate to be funded by <strong>National Natural Science Foundation of China (for Ph.D. Candidate)</strong>.</li>
-<li><strong style="color: #667eea;">[Dec. 2024]</strong> Fortunate to receive the <strong>First-Prize Scholarship</strong> of Tsinghua University.</li>
-<li><strong style="color: #667eea;">[Oct. 2024]</strong> The personal Google Scholar citations has reached <strong>400</strong>.</li>
-<li><strong style="color: #667eea;">[Oct. 2024]</strong> One paper has been accepted by <a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=69" style="color: #667eea; text-decoration: none;">IEEE TKDE</a>.</li>
-<li><strong style="color: #667eea;">[Jul. 2024]</strong> One survey paper has been accepted by <a href="http://www.aas.net.cn" style="color: #667eea; text-decoration: none;">Acta Automatica Sinica</a>.</li>
-<li><strong style="color: #667eea;">[Jul. 2024]</strong> One paper has been accepted by <a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=9984155" style="color: #667eea; text-decoration: none;">IEEE TICPS</a>.</li>
-<li><strong style="color: #667eea;">[May 2024]</strong> One paper has been accepted by <a href="http://2024.cn-tcpc.org/home/" style="color: #667eea; text-decoration: none;">CPCC 2024</a>.</li>
-<li><strong style="color: #667eea;">[May 2024]</strong> One paper has been accepted by <a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?reload=true&punumber=19" style="color: #667eea; text-decoration: none;">IEEE TIM</a>.</li>
-<li><strong style="color: #667eea;">[May 2024]</strong> One paper has been accepted by <a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=8856" style="color: #667eea; text-decoration: none;">IEEE TASE</a>.</li>
-<li><strong style="color: #667eea;">[Apr. 2024]</strong> The personal Google Scholar citations has reached <strong>300</strong>.</li>
-<li><strong style="color: #667eea;">[Feb. 2024]</strong> One paper has been accepted by <a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=5962385" style="color: #667eea; text-decoration: none;">IEEE TNNLS</a>.</li>
-<li><strong style="color: #667eea;">[Jan. 2024]</strong> One paper has been accepted by <a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=7433297" style="color: #667eea; text-decoration: none;">IEEE TETCI</a>.</li>
-<li><strong style="color: #667eea;">[Dec. 2023]</strong> Fortunate to receive the <strong>Outstanding Doctoral Candidate of BAA</strong>.</li>
-<li><strong style="color: #667eea;">[Nov. 2023]</strong> One paper has been accepted by <a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6221036" style="color: #667eea; text-decoration: none;">IEEE TCYB</a>.</li>
-<li><strong style="color: #667eea;">[Nov. 2023]</strong> One paper has been accepted by <a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=9424" style="color: #667eea; text-decoration: none;">IEEE TII</a>.</li>
-<li><strong style="color: #667eea;">[Oct. 2023]</strong> One paper has been accepted by <a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=8856" style="color: #667eea; text-decoration: none;">IEEE TASE</a>.</li>
-<li><strong style="color: #667eea;">[Oct. 2023]</strong> Fortunate to receive the <strong>National Scholarship</strong> of P. R. China for Graduates.</li>
-<li><strong style="color: #667eea;">[Oct. 2023]</strong> One paper has been accepted by <a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=24" style="color: #667eea; text-decoration: none;">IEEE TR</a>.</li>
-<li><strong style="color: #667eea;">[Sep. 2023]</strong> One paper has been accepted by <a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6221021" style="color: #667eea; text-decoration: none;">IEEE TSMCA</a>.</li>
-<li><strong style="color: #667eea;">[Sep. 2023]</strong> Fortunate to receive the <strong>Social Practice Scholarship</strong> of Tsinghua University.</li>
-<li><strong style="color: #667eea;">[Aug. 2023]</strong> I have completed my Social Practice. <a href="https://www.sohu.com/a/710990497_120972834" style="color: #667eea; text-decoration: none;">Nice experience :)</a></li>
-<li><strong style="color: #667eea;">[Jul. 2023]</strong> The personal Google Scholar citations has reached <strong>200</strong>.</li>
-<li><strong style="color: #667eea;">[Jul. 2023]</strong> One paper has been accepted by <a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=5962385" style="color: #667eea; text-decoration: none;">IEEE TNNLS</a>.</li>
-<li><strong style="color: #667eea;">[Jun. 2023]</strong> One paper has been accepted by <a href="https://fdd2023.aconf.org" style="color: #667eea; text-decoration: none;">CAA SAFEPROCESS 2023</a>.</li>
-<li><strong style="color: #667eea;">[May 2023]</strong> One paper has been accepted by <a href="http://2023.cn-tcpc.org/home/" style="color: #667eea; text-decoration: none;">CPCC 2023</a>.</li>
-<li><strong style="color: #667eea;">[Apr. 2023]</strong> One paper has been accepted by <a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?reload=true&punumber=19" style="color: #667eea; text-decoration: none;">IEEE TIM</a>.</li>
-<li><strong style="color: #667eea;">[Apr. 2023]</strong> One paper has been accepted by <a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6979" style="color: #667eea; text-decoration: none;">IEEE TITS</a>.</li>
-<li><strong style="color: #667eea;">[Dec. 2022]</strong> One paper has been accepted by <a href="https://s-cubeconference.eai-conferences.org/2022/" style="color: #667eea; text-decoration: none;">S-CUBE 2022</a>.</li>
-<li><strong style="color: #667eea;">[Nov. 2022]</strong> One paper has been accepted by <a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=5962385" style="color: #667eea; text-decoration: none;">IEEE TNNLS</a>.</li>
-<li><strong style="color: #667eea;">[Oct. 2022]</strong> Fortunate to receive <strong>National Scholarship</strong> of P. R. China for Graduates.</li>
-<li><strong style="color: #667eea;">[Oct. 2022]</strong> I have completed my National Scholarship defense :)</li>
-<li><strong style="color: #667eea;">[Aug. 2022]</strong> One paper has been accepted by <a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=87" style="color: #667eea; text-decoration: none;">IEEE TCST</a>.</li>
-<li><strong style="color: #667eea;">[Jun. 2022]</strong> One paper has been accepted by <a href="http://2022.cn-tcpc.org/home/" style="color: #667eea; text-decoration: none;">CPCC 2022</a>.</li>
-<li><strong style="color: #667eea;">[Aug. 2021]</strong> One paper has been accepted by <a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?reload=true&punumber=19" style="color: #667eea; text-decoration: none;">IEEE TIM</a>.</li>
-</div>
-</ul>
-</div>
+    <div class="expand-bar">
+      <button type="button" class="expand-btn" data-toggle-group="news-extra" data-label-more="Show earlier news (16)" data-label-less="Show fewer news">
+        <span>Show earlier news (16)</span>
+        <i class="fa-solid fa-chevron-down"></i>
+      </button>
+    </div>
+  </div>
+</section>

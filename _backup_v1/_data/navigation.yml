@@ -1,0 +1,32 @@
+main:
+
+  - title: "Contact"
+    url: ./#contact 
+    right: true 
+
+  - title: "Life"
+    url: ./#life
+
+  - title: "Resources"
+    url: ./#resources
+
+  - title: "Publications"
+    url: ./#publications
+
+  - title: "Services"
+    url: ./#services
+
+  - title: "Honors"
+    url: ./#honors
+
+  - title: "News"
+    url: ./#news
+
+  - title: "Research"
+    url: ./#research
+
+  - title: "Experience"
+    url: ./#education
+
+  - title: "About Me"
+    url: ./#about-me

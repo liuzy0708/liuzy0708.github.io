@@ -3,27 +3,28 @@ main:
 Preprint:
 
   - title: "Predictive Relative-Velocity Steering for Safe Robotic Manipulator Teleoperation in Dynamic Environments"
-    authors: Changhao Hu#, <strong>Zeyi Liu</strong># , Songqiao Hu# , Shuang Liu, Zihan Meng, Xiao He
-    conference_short: arXiv 
-    conference: "arXiv"
-    notes: 
+    authors: Changhao Hu#, <strong>Zeyi Liu</strong>#, Songqiao Hu#, Shuang Liu, Zihan Meng, Xiao He
+    conference_short: arXiv
+    conference: "arXiv Preprint"
+    year: 2026
+    topics: [control]
+    selected: true
+    gs_id: nWoA1JPTheMC
     pdf: https://arxiv.org/pdf/2608.13284
-    page: 
-    bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:G4dOf4Vnr7EJ:scholar.google.com/&output=citation&scisdr=CoFlnGHpEI6t4EYvA9I:AIVdB-wAAAAAaoMpG9LB0uvRFY5pahwSgvVmjTo&scisig=AIVdB-wAAAAAaoMpG_MQN7r-oSUuUauY9Skr42Y&scisf=4&ct=citation&cd=-1&hl=zh-CN
-    code: 
     image: ./assets/img/pics/HuCH01.mp4
     others: Preprint, 2026
-    
+
   - title: "SafeLink: Safety-critical control under dynamic and irregular unsafe regions"
     authors: Songqiao Hu, Zidong Wang, <strong>Zeyi Liu</strong>, Zhen Shen, Xiao He
-    conference_short: arXiv 
-    conference: "arXiv"
-    notes: 
+    conference_short: arXiv
+    conference: "arXiv Preprint"
+    year: 2026
+    topics: [control]
+    selected: true
+    gs_id: qsWQJNntlusC
     pdf: https://arxiv.org/pdf/2503.16551
-    page: 
-    bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:YqOAjDF56AYJ:scholar.google.com/&output=citation&scisdr=CoFlnGHpEI6t4EYvLlU:AIVdB-wAAAAAaoMpNlVVP0TvnRswwV367szUCs4&scisig=AIVdB-wAAAAAaoMpNsKHhu_50r_tXHHG35d6U4s&scisf=4&ct=citation&cd=-1&hl=zh-CN 
-    code: 
     image: ./assets/img/pics/HuSQ03.mp4
+    poster: ./assets/img/pics/HuSQ03.png
     others: Preprint, 2026
 
 Journal:
@@ -32,77 +33,98 @@ Journal:
     authors: <strong>Zeyi Liu</strong>, Zidong Wang, Songqiao Hu, Xiao He, Xuelong Li
     conference_short: IEEE TPAMI
     conference: "IEEE Transactions on Pattern Analysis and Machine Intelligence"
+    year: 2026
+    topics: [rtsa]
+    selected: true
+    gs_id: 17ZO-CJnx_8C
     notes: CCF-A
     pdf: https://ieeexplore.ieee.org/abstract/document/11733563/
-    bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:eOG9mBhnA6IJ:scholar.google.com/&output=citation&scisdr=CiBLXgsCEI6t4BHqkc4:ACTRDVEAAAAAatTsic4ozTGROZKCU7Re0PJFquk&scisig=ACTRDVEAAAAAatTsiR_yc0oqnhtnVgRIJGNk2nw&scisf=4&ct=citation&cd=-1&hl=zh-CN
     image: ./assets/img/pics/LiuZY14.png
     code: https://github.com/liuzy0708/ATCM
     others: Early Access, 2026
 
   - title: "Multimodal Benchmark for Safety Assessment in Industrial Inspection Scenarios"
     authors: <strong>Zeyi Liu</strong>, Shuang Liu, Jihai Min, Zhaoheng Zhang, Jun Cen, Pengyu Han, Songqiao Hu, Zihan Meng, Xiao He, Donghua Zhou
-    conference_short: SciData 
-    conference: "Scientific Data"
+    conference_short: SciData
+    conference: "Scientific Data (Nature Portfolio)"
+    year: 2026
+    topics: [rtsa, survey]
+    selected: true
+    gs_id: EBV337fEn3EC
     notes: Data Article
     pdf: https://www.nature.com/articles/s41597-026-07796-x
     page: https://github.com/liuzy0708/InspecSafe
-    bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:YRM15nqKDCcJ:scholar.google.com/&output=citation&scisdr=CslAm-1fEIX_lLQEWUg:AM1tuoMAAAAAangCQUi6baP5a1_grd-kPJ_EEe4&scisig=AM1tuoMAAAAAangCQYZoEkoc9sJ92oh1noeDPUo&scisf=4&ct=citation&cd=-1&hl=zh-CN
     code: https://huggingface.co/datasets/Tetrabot2026/InspecSafe-V1
     image: ./assets/img/pics/InspecSafe-work.mp4
+    poster: ./assets/img/pics/InspecSafe-work.png
     others: vol. 13, no. 1198, 2026
 
   - title: "VLSA: Vision-Language-Action Models with Plug-and-Play Safety Constraint Layer"
-    authors: Songqiao Hu#, <strong>Zeyi Liu</strong># , Shuang Liu, Jun Cen, Zihan Meng, Shihefeng Wang, Xiang Li, Xiao He 
-    conference_short: IROS 2026 
+    authors: Songqiao Hu#, <strong>Zeyi Liu</strong>#, Shuang Liu, Jun Cen, Zihan Meng, Shihefeng Wang, Xiang Li, Xiao He
+    conference_short: IROS 2026
     conference: "IEEE/RSJ International Conference on Intelligent Robots and Systems"
-    notes: 
-    pdf: https://arxiv.org/pdf/2512.11891
+    year: 2026
+    topics: [control]
+    selected: true
+    gs_id: i_7YvbSbtFEC
+    pdf: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11777618
     page: https://vlsa-aegis.github.io
-    bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:sGR7blSqglMJ:scholar.google.com/&output=citation&scisdr=Cry0XUQbEJft0Yd7KWc:ALhkC2QAAAAAaUd9MWcNYRTXJzTe2gmWVgyJEy4&scisig=ALhkC2QAAAAAaUd9MVH_jL6ix0wIzrc1CqCn9wI&scisf=4&ct=citation&cd=-1&hl=zh-CN
     code: https://github.com/THU-RCSCT/vlsa-aegis
     image: ./assets/img/pics/AEGIS.mp4
+    poster: ./assets/img/pics/AEGIS.png
     others: Article In Press, 2026
 
   - title: "Dual-stage Dynamic Adaptation for Fault Diagnosis With Time-varying Operating Conditions"
-    authors: Shijin Chen#, <strong>Zeyi Liu</strong>#, Chenyang Li#, Dongliang Zou, Xiao He, Donghua Zhou 
+    authors: Shijin Chen#, <strong>Zeyi Liu</strong>#, Chenyang Li#, Dongliang Zou, Xiao He, Donghua Zhou
     conference_short: IEEE TMECH
     conference: "IEEE/ASME Transactions on Mechatronics"
+    year: 2026
+    topics: [fault]
+    selected: true
+    gs_id: hfzGNhXhx5MC
     notes: CAA-A
     pdf: https://ieeexplore.ieee.org/abstract/document/11574909
-    bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:NKMRaQEYRgQJ:scholar.google.com/&output=citation&scisdr=CslAm-1fEIX_lLQHMsQ:AM1tuoMAAAAAangBKsQkZ5l8bWXofa6geynNEgI&scisig=AM1tuoMAAAAAangBKmMWs91TO3XiQTRsphDXnwA&scisf=4&ct=citation&cd=-1&hl=zh-CN
     code: https://github.com/Jay0804/DSDA
     image: ./assets/img/pics/HanPY03.png
-    others: vol. 65, pp. 112583, 2026.
+    others: vol. 65, pp. 112583, 2026
 
   - title: "Multi-mode Fault Diagnosis Datasets of Three-phase Asynchronous Motor Under Variable Working Conditions"
-    authors: Shijin Chen#, <strong>Zeyi Liu</strong>#, Chenyang Li#, Dongliang Zou, Xiao He, Donghua Zhou 
+    authors: Shijin Chen#, <strong>Zeyi Liu</strong>#, Chenyang Li#, Dongliang Zou, Xiao He, Donghua Zhou
     conference_short: DIB
     conference: "Data in Brief"
+    year: 2026
+    topics: [fault, survey]
+    gs_id: oursBaop5wYC
     notes: Data Article
-    pdf: https://pdf.sciencedirectassets.com/311593/AIP/1-s2.0-S2352340926001368/main.pdf?X-Amz-Security-Token=IQoJb3JpZ2luX2VjEFEaCXVzLWVhc3QtMSJHMEUCICZoxbyr%2B1VhkkEJ2Z0e6caJHOAkF9LOowg6Qr8CUK0iAiEAuHJSttTpreBClqfCXE%2FH6WGnzgjDSuKEuYUo%2BZkNfpkqsgUIGhAFGgwwNTkwMDM1NDY4NjUiDA0LEk%2B3sFj1O%2Bz0kiqPBZSQwmWWVWU3qW05kWWxsNkFlny4qeLKOLxOn7f08%2Fd6kgKhMOOqFhvumynh4qrE%2Fd1ae%2BHIqGP2jEwt54VXDG3J3IKQQJZW94Ycuna8W7JyGq6hvwCgpgbdM2jgiixQ%2BcaYYPVTRZkHRnqzW0bTMPtAIQLqGLnrJGPsaYKBbj6Iq3i5pvu39m%2FIIwWCTyTSXlF41WaYkO6a8Rmdx6c5yIpzjz9FzSZNbAdGZOToEusIgG9RVBo6PNFUhJ0KoU1ymFuXJdc68jHP8mjuN5fJBEdWtm1v8bWdnmO1FmH0mjm3tA8TI0Fj3NcPB7MOzA8zzv8PM3QJC0eiIZFavNpEm4bALs5fBv9aU5TnvYYhwBdpJYXZggqlNde8TjhvSzccISPTHl1mJc%2Bmd0CxB3KFjJqSD3e%2BTUAf7qpd0lHdyqt6o71dokyXFZDvp3UcYKRwnZ4mwR35WVUyavWOg4Qxeya6RgJ53aeSybKAHaylYBkmmPFxg%2F0VbQxdFxjOUVclwl7fwlItmMNPTHgeh2uQDnr6COSh2R3VmnI8RUaR%2F3VB9b9xc4n6sbBIAs5nfQbNNnUMn%2F0KihQVqSrWfnPwSGn9X1vxE%2Bk9MWCvk9tAfsNDRSfv9XgV3cLmxGlbV5pLGCCElT5r2SZZKQ8fxYCn8wIzzNr7CzLK%2FS4N%2FY50nk6aJcyupW1SwAlSop4cFPjNPhShYPdGLp8YvrB6dDquWjzuNjMsZJhx8QTI5Vrxuf89NWH2YCs2nPw%2FmANgIStjf9%2FQwPlZ2jNlNYm%2BySz3Z56OMjC%2F3WEjwXGkwmTpXFtmbZ2ffSTxLUxqZiV4qsfS3O37iImee%2Bh%2B0eAPIv%2FOfqu7I5qhSnOeeI1OkkPyldgwhojGzAY6sQF9j4Q2%2F5lbMW0pBTDbQnOI8mIJyFht7fNoKBqbV7ID7PKsjqnLu%2FiGc0XLja%2BCv8oP4DkdUW6IqEoxyIV%2BllMVNe5KbddZ9hB3zNeaJrpglerRs2WSRq10CnN5R2HqZkoChNiYq05Co96UV5mX7jAksHOi%2FPcK5BWUlbeqgawHFjGq5vul19k79OOWmJgf%2B3YkKGwcMfP9dpjBhChPTa675bjfiSzk3fcuAWofkFaXBWY%3D&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20260215T101829Z&X-Amz-SignedHeaders=host&X-Amz-Expires=300&X-Amz-Credential=ASIAQ3PHCVTYS5R2MKUF%2F20260215%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Signature=6289a016edab6c90a2a5167b9d58b95d4bdb28729965b088566f79563ba9f228&hash=682590fdd9190bd9756dba9af7561eb896cc6d8f1c84f382a7a97373ed447fb7&host=68042c943591013ac2b2430a89b270f6af2c76d8dfd086a07176afe7c76c2c61&pii=S2352340926001368&tid=spdf-ae055cf4-a6bd-43a5-934d-0576884713de&sid=487297e715d57540260a910058ab8292bf0fgxrqa&type=client&tsoh=d3d3LnNjaWVuY2VkaXJlY3QuY29t&rh=d3d3LnNjaWVuY2VkaXJlY3QuY29t&ua=190b5e0c075053060c5705&rr=9ce40fc0b9a0ddff&cc=cn&kca=eyJrZXkiOiJIaVhNNW9CRmpuTVZQSTRUMW9sQ3pwL1N3WGV1VWYxWTBmRGRnNVFVMmtBVjB1anljU3Eyd25SZWpaUmowcTBDcFJqYUc4S3NISWpUODNGZUlZZjhBeGtnVjJpbEVxZ3F3RXFVUTUvdkJrT3pCcHU2d0VJR0VFeWgwaEYvR2FXY1hkTThpK1d3QU4vNWpyS21QSUxMVEd3UVNmekR1OW9oaWh4YVlyUTdNcVNkSDhCWSIsIml2IjoiOTMwOGI4YjZmMjlkODI1Y2FmYjQyZDQ5MjE0MzY5MmEifQ==_1771150716272
-    bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:LjkwWc1aKQYJ:scholar.google.com/&output=citation&scisdr=CjyGZEn0EIX_lxiLqb4:ADi0EEUAAAAAadSNsb4iiAOBNijRzrtTlDLV7Po&scisig=ADi0EEUAAAAAadSNsU_R-gtgDeo_c9isoitZcoY&scisf=4&ct=citation&cd=-1&hl=zh-CN
+    pdf: https://www.sciencedirect.com/science/article/pii/S2352340926001368
     code: https://github.com/liuzy0708/MCC5-THU-Motor-Benchmark-Datasets
     image: ./assets/img/pics/MCC5-Tsinghua-Motor.png
-    others: vol. 65, pp. 112583, 2026.
+    others: vol. 65, pp. 112583, 2026
 
   - title: "Incremental Learning-Enabled Fault Diagnosis of Dynamic Systems: A Comprehensive Review"
-    authors: <strong>Zeyi Liu</strong>, Xiao He, Biao Huang, Donghua Zhou 
+    authors: <strong>Zeyi Liu</strong>, Xiao He, Biao Huang, Donghua Zhou
     conference_short: IEEE TCYB
-    conference: " IEEE Transactions on Cybernetics"
+    conference: "IEEE Transactions on Cybernetics"
+    year: 2025
+    topics: [fault, survey]
+    selected: true
+    gs_id: 6VlyvFCUEfcC
     notes: Survey, CAA-A, CCF-B
     pdf: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11104131
-    bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:1CaYjHGLCwMJ:scholar.google.com/&output=citation&scisdr=Cry0XUQbEJft0Yd_5XA:ALhkC2QAAAAAaUd5_XDY7FAPhVzfBki85c0fw7c&scisig=ALhkC2QAAAAAaUd5_T-nLa5Kk7dCWP2fFnXzlh8&scisf=4&ct=citation&cd=-1&hl=zh-CN
     code: https://github.com/liuzy0708/ILFD_Survey
     image: ./assets/img/pics/LiuZY13.png
-    others: vol. 55, no. 12, pp. 5633-5649, 2025.
+    others: vol. 55, no. 12, pp. 5633-5649, 2025
 
   - title: "Multi-Condition Fault Diagnosis of Dynamic Systems: A Survey, Insights, and Prospects"
-    authors: Pengyu Han, <strong>Zeyi Liu</strong>, Xiao He, Steven X Ding, Donghua Zhou 
+    authors: Pengyu Han, <strong>Zeyi Liu</strong>, Xiao He, Steven X Ding, Donghua Zhou
     conference_short: IEEE TASE
     conference: "IEEE Transactions on Automation Science and Engineering"
+    year: 2025
+    topics: [fault, survey]
+    selected: true
+    gs_id: ZqE1mSdD_DYC
     notes: Survey, CAA-A+
     pdf: https://ieeexplore.ieee.org/abstract/document/11007216
-    bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:fSapO6fXkm0J:scholar.google.com/&output=citation&scisdr=ClHi8GEvENPOhMSSKS8:AFWwaeYAAAAAZ3-UMS8hkWU0C04ynUpcZ9XAoGQ&scisig=AFWwaeYAAAAAZ3-UMZCXwegFvH8ZwCuqm7aDr3A&scisf=4&ct=citation&cd=-1&hl=zh-CN
     code: https://github.com/Jay0804/Multi-Condition-Fault-Diagnosis
     image: ./assets/img/pics/HanPY02.png
     others: vol. 22, pp. 15728-15744, 2025
@@ -111,87 +133,99 @@ Journal:
     authors: Chen Li, <strong>Zeyi Liu</strong>, Xiao He, Pengyu Han
     conference_short: IEEE TNNLS
     conference: "IEEE Transactions on Neural Networks and Learning Systems"
+    year: 2025
+    topics: [rtsa]
+    gs_id: n3vGvpFsckwC
     notes: CAA-A, CCF-B
     pdf: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11008714
-    bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:Ab6580rEgV0J:scholar.google.com/&output=citation&scisdr=CgKVo58bEJft0HzpnA4:AAZF9b8AAAAAaLzvhA6OPLVgi_YM6r7kZH3bBTA&scisig=AAZF9b8AAAAAaLzvhNpWi-nIwEJFROQUWCnFBcA&scisf=4&ct=citation&cd=-1&hl=zh-CN
     code: https://github.com/liuzy0708/Awesome_OL
     image: ./assets/img/pics/LiC03.png
     others: vol. 36, no. 9, pp. 17227-17238, 2025
 
   - title: "A Hierarchical Cross-modal Spatial Fusion Network for Multimodal Emotion Recognition"
-    authors: Ming Xu, Tuo Shi, Hao Zhang, <strong>Zeyi Liu</strong>, Xiao He 
+    authors: Ming Xu, Tuo Shi, Hao Zhang, <strong>Zeyi Liu</strong>, Xiao He
     conference_short: IEEE TAI
     conference: "IEEE Transactions on Artificial Intelligence"
-    notes: 
+    year: 2025
+    topics: [other]
+    gs_id: -uzm3Y7AvW0C
     pdf: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10820048
-    bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:Tm8nAYJcWLoJ:scholar.google.com/&output=citation&scisdr=ClHi8GEvENPOhMSVZPk:AFWwaeYAAAAAZ3-TfPmw3ZPLeDvE00yz1IzQhUg&scisig=AFWwaeYAAAAAZ3-TfAayV4HLU637uDenrgJgFrI&scisf=4&ct=citation&cd=-1&hl=zh-CN
-    code: 
     image: ./assets/img/pics/XuM02.png
     others: vol. 6, no. 5, pp. 1429-1438, 2025
 
   - title: "Online Dynamic Hybrid Broad Learning System for Real-time Safety Assessment of Dynamic Systems"
-    authors: <strong>Zeyi Liu</strong>, Xiao He 
+    authors: <strong>Zeyi Liu</strong>, Xiao He
     conference_short: IEEE TKDE
     conference: "IEEE Transactions on Knowledge and Data Engineering"
+    year: 2024
+    topics: [rtsa]
+    selected: true
+    gs_id: -yGd096yOn8C
     notes: CAA-A, CCF-A
     pdf: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10750900
-    bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:Vx3HiP_GZl0J:scholar.google.com/&output=citation&scisdr=ClHi8GEvEMLgnOKDXmk:AFWwaeYAAAAAZ0GFRmkZq9P2P8FVu1oz5tDFSz8&scisig=AFWwaeYAAAAAZ0GFRs0tMYHN9Xj5gA1UR8adHTQ&scisf=4&ct=citation&cd=-1&hl=zh-CN
     code: https://github.com/liuzy0708/Awesome_OL
     image: ./assets/img/pics/LiuZY10.png
     others: vol. 36, no. 12, pp. 8928-8938, 2024
 
   - title: "Real-time Safety Assessment Techniques of Dynamic Systems (in Chinese)"
-    authors: Xiao He, <strong>Zeyi Liu</strong>, Songqiao Hu, Chang Liu, Donghua Zhou 
+    authors: Xiao He, <strong>Zeyi Liu</strong>, Songqiao Hu, Chang Liu, Donghua Zhou
     conference_short: AAS
     conference: "Acta Automatica Sinica"
+    year: 2025
+    topics: [rtsa, survey]
+    gs_id: H_jBuBxbQIAC
     notes: Survey, CAA-A, CCF-A
     pdf: http://www.aas.net.cn/cn/article/doi/10.16383/j.aas.c240096
-    bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:5VYV-WceDQsJ:scholar.google.com/&output=citation&scisdr=ClFlswKLEMLgnX93EcQ:AFWwaeYAAAAAZtxxCcS5hBpTG2EHwb2YtDUH5P4&scisig=AFWwaeYAAAAAZtxxCerDYW_QMaAU4D65-8B717U&scisf=4&ct=citation&cd=-1&hl=zh-CN
-    code: 
     image: ./assets/img/pics/LiuZY11.png
     others: vol. 51, no. 2, pp. 249-270, 2025
 
   - title: "Imbalanced Real-Time Fault Diagnosis Based on Minority-Prioritized Online Semi-Supervised RVFL Network"
-    authors: Pengyu Han, Shijin Chen, <strong>Zeyi Liu</strong>, Xiao He 
+    authors: Pengyu Han, Shijin Chen, <strong>Zeyi Liu</strong>, Xiao He
     conference_short: IEEE TIM
     conference: "IEEE Transactions on Instrumentation and Measurement"
+    year: 2024
+    topics: [fault]
+    gs_id: tuHXwOkdijsC
     notes: CAA-B
     pdf: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10530529
-    bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:tVjeOob1zycJ:scholar.google.com/&output=citation&scisdr=ClHstp_fEMLgnemp6cg:AFWwaeYAAAAAZkqv8cg-oFKp39kfsFK8_Kx2d_A&scisig=AFWwaeYAAAAAZkqv8QS3OLMCQRPpIJwH5sGFprw&scisf=4&ct=citation&cd=-1&hl=zh-CN
     code: https://github.com/THUFDD/MPOS-RVFL
     image: ./assets/img/pics/HanPY01.png
     others: vol. 73, pp. 1-10, 2024
 
   - title: "Contrastive Preference-Guided Active Learning Approach Based on Ranking Correlation for Chunk-Level RTSA"
-    authors: <strong>Zeyi Liu</strong>, Xiao He 
+    authors: <strong>Zeyi Liu</strong>, Xiao He
     conference_short: IEEE TASE
     conference: "IEEE Transactions on Automation Science and Engineering"
-    notes:  CAA-A+, CCF-B
+    year: 2024
+    topics: [rtsa]
+    gs_id: PVjk1bu6vJQC
+    notes: CAA-A+, CCF-B
     pdf: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10538239
-    bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:P-kFMG9eV0EJ:scholar.google.com/&output=citation&scisdr=ClHstp_fEMLgncEH2U8:AFWwaeYAAAAAZmIBwU8ifHxmA404yFEFjz2AnYc&scisig=AFWwaeYAAAAAZmIBwSe-0hZM_1qiBjqYSZcnYYs&scisf=4&ct=citation&cd=-1&hl=zh-CN
     image: ./assets/img/pics/LiuZY02_1.png
     others: In Press, 2024
 
-
   - title: "CADM+: Confusion-Based Learning Framework with Drift Detection and Adaptation for Chunk-Level RTSA"
-    authors: Songqiao Hu, <strong>Zeyi Liu</strong>, Minyue Li, Xiao He 
+    authors: Songqiao Hu, <strong>Zeyi Liu</strong>, Minyue Li, Xiao He
     conference_short: IEEE TNNLS
     conference: "IEEE Transactions on Neural Networks and Learning Systems"
+    year: 2025
+    topics: [rtsa]
+    gs_id: Mojj43d5GZwC
     notes: CAA-A, CCF-B
     pdf: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10458267
-    bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:O96PHTjXRh8J:scholar.google.com/&output=citation&scisdr=ClGW_-5_EMLgnljem7I:AFWwaeYAAAAAZfvYg7I6fOnTN7NKdzpVKSWMcgg&scisig=AFWwaeYAAAAAZfvYg2PcIFmOndkVWrROkzxNfAo&scisf=4&ct=citation&cd=-1&hl=zh-CN
     code: https://github.com/songqiaohu/CADM-plus
     image: ./assets/img/pics/HuSQ01.png
     others: vol. 36, no. 3, pp. 5126-5139, 2025
 
-  - title: "A Dynamic Anchor-Based Oline Semi-Supervised Learning Approach for Fault Diagnosis Under Variable Operating Condition"
+  - title: "A Dynamic Anchor-Based Online Semi-Supervised Learning Approach for Fault Diagnosis Under Variable Operating Condition"
     authors: Wei Li, <strong>Zeyi Liu</strong>, Pengyu Han, Xiao He, Limin Wang, Tao Zhang
     conference_short: NeuroC
     conference: "Neurocomputing"
+    year: 2025
+    topics: [fault]
+    gs_id: c59VksA5Vz4C
     notes: CAA-B, CCF-C
     pdf: https://www.sciencedirect.com/science/article/abs/pii/S0925231225008094
-    bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:6OEo12Ti0koJ:scholar.google.com/&output=citation&scisdr=ClHi8GEvEIK6wUGPSSE:AFWwaeYAAAAAZ_yJUSFUvu3GQtLf17AZWmv_-XU&scisig=AFWwaeYAAAAAZ_yJUW24ea8dkZZQkdYmtNJXy5w&scisf=4&ct=citation&cd=-1&hl=zh-CN
-    code: 
     image: ./assets/img/pics/LiW02.png
     others: vol. 638, no. 130137, 2025
 
@@ -199,278 +233,282 @@ Journal:
     authors: Tao Wen, Rui Zheng, Ting Wu, <strong>Zeyi Liu</strong>, Mi Zhou, Tahir Abbas Syed, Darminder Ghataoura, Yu-wang Chen
     conference_short: EJOR
     conference: "European Journal of Operational Research"
+    year: 2025
+    topics: [other, survey]
+    gs_id: AzKEL7Gb_04C
     notes: Survey, CAA-B
-    pdf: https://pdf.sciencedirectassets.com/271700/AIP/1-s2.0-S0377221724009573/main.pdf?X-Amz-Security-Token=IQoJb3JpZ2luX2VjEGIaCXVzLWVhc3QtMSJGMEQCIEoNJTSsEITQegwCFzBa%2BsCTbgf4YJxGMy867cCNLfPxAiBXS8%2B3GIcqjJGl37j0%2BU9PB%2Bnlz1yFn5Zy12oqfd%2BwvSq8BQib%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F8BEAUaDDA1OTAwMzU0Njg2NSIMp%2FhrKaABezjFP777KpAF95Rj2OBGV7a7qyxcWzGtHqVW2jm8PuF3PDH%2FTWBewgensnGn9DQHmSkhDxYgZmGQPe%2FWl%2FtlULuY2zCg5upPb2%2FOJ12puUFWCj7nKaYo8nhGu7eQ7lQv2kwF6ckBBOVxBkH%2B7mdZRSrIQZhWmQLbmhGzBy3ShZ8Vb7xpdnK0AUmk0DiaogiJaCyFavDkMpP%2FaQMrO%2FFqoBIiual1bRYZyNcjc8X8icqupW1Aw%2BGugDXS1LvA1rpL0smjbv0OYdg%2FX044RqE0JaJofe99i22anQJwHthw9ppMMYfLkbqus7DOGG0xb8iBCuL27KZA1P42hAqBNAFhgnkdlm%2BSiSmTO4to0rRmNyReCM1%2B8itC29iquRayM%2BLP9TxKdPiYCaYNXKQFQUjuFjMyDKXnECkzIClNRIBHA%2BBWIlJ3lkGh2s61ayxruHYG6UkSdpOokGzjZkdn9TgLBCHMZCDyMqi%2FBLzlJ6yNmC7bl4clthj%2FrC5tvU39DDoHIOEijPVuXAUQD82qqOlqiPcc1QoQ951mhwxYXG%2BTdiIwHo1DLY78r1P%2F0y8PC7cGSFvShog36Ouz%2BOnxMCJzZehpseSyAGjLalctxeKSPTRuj27AYK2xngVAs5ha5Zkp%2F9t0gr%2BkvDSUgMwi%2FC4aWY6Sq8wImRsH1e6pZa9mXd7CRgFkM0Ax21ZeVaAcf2KsHrV%2FWHXXdDyAmZiQWiwvZ0CcJUeVup5nVlknOtpOfwOPFwT2Z9I1U1gZDPgHiKS8B%2BewggvIg8Ejjubgd8PfvjL9XF4ZhZPJwssovbJo%2Bwfydl0xEPi%2FbydyS%2BZ%2FbTOu%2FX0Ga7nk00vwjrWGpL2CvgVzJ5ZhPrJ7r8EwLCx5UfsJiczWfcYqD0ow%2BMuJvgY6sgFZQiIj4%2F22oItf6P%2F%2Fj1UmXyjT3Z%2BRS3u3ou5XuP1b9qUhxpf7zyxtBwFra1YjO5FRKLZStOStDFDaWhb4%2BoztW3mOfSHVpdYAVcwTI2CgFVJJ8IBXUv3GdVDegY953luM0FLY94tl5SI7GUsNL8EODzstCZBEWardoc2WLZ4WQ195uMm%2FU119vDVyqAXkQl3LGbUrobTvYpejY%2F1%2B2d4Y4LKLxF7KHfKKMjMkXwFKJ6hW&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20250301T021831Z&X-Amz-SignedHeaders=host&X-Amz-Expires=300&X-Amz-Credential=ASIAQ3PHCVTYRROCO2RB%2F20250301%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Signature=4b07161e373f3ed34cf77efbf3d83e6154fa74064a6b49d4834d92de19060791&hash=057b3abe1796ce1e684be70283725317476985ba3310e931f5110012ee3cebe4&host=68042c943591013ac2b2430a89b270f6af2c76d8dfd086a07176afe7c76c2c61&pii=S0377221724009573&tid=spdf-ea161012-f22f-4d62-987f-2884f8696761&sid=22076f5147e41949973be1d-65b2cfbbb212gxrqa&type=client&tsoh=d3d3LnNjaWVuY2VkaXJlY3QuY29t&rh=d3d3LnNjaWVuY2VkaXJlY3QuY29t&ua=190856535e51550f520f06&rr=91952a0add8addc6&cc=cn&kca=eyJrZXkiOiJqc252WERMQlRWT053akJLTlNQQ3dRWk5Uby93a2VlV0lSMkp4WTVSUlZialdpQUVqMzYzMzNWM1FRRVM4MVZuUWhxQ0xBUWpOZUc1enlRUndoaVNjOHd4U1MvYk1IQVpPV3lMQ3h0THFmemc4cFoyUnRidTZVenFDbGhVN01xQTh5Q2FUU3cvOEErTVNKUWZxSjRpTFVKVnlIZmtHdE8veUgrMTNNRWxYMVhlOHB6RTV3PT0iLCJpdiI6ImRlMWM5MTNiMDgwMWNmYmEzYWE2NGM5NTViMzcwZDMzIn0=_1740795774763
-    bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:swbEA29AgGQJ:scholar.google.com/&output=citation&scisdr=ClFgP8YbEIK6wX9371c:AFWwaeYAAAAAZ8Jx91fHYMyGc0DPAuGwhCAEIks&scisig=AFWwaeYAAAAAZ8Jx94BGDELp0VurlqOCC4JQBc0&scisf=4&ct=citation&cd=-1&hl=zh-CN
-    code: 
+    pdf: https://www.sciencedirect.com/science/article/pii/S0377221724009573
     image: ./assets/img/pics/WenT01.png
     others: vol. 325, no. 3, pp. 381-399, 2025
-    
 
   - title: "Game-Theoretic Expert Importance Evaluation Model Guided by Cooperation Effects for SNGDM"
-    authors: <strong>Zeyi Liu</strong>#, Tao Wen#, Yong Deng, and Hamido Fujita 
+    authors: <strong>Zeyi Liu</strong>#, Tao Wen#, Yong Deng, and Hamido Fujita
     conference_short: IEEE TETCI
     conference: "IEEE Transactions on Emerging Topics in Computational Intelligence"
-    notes: 
+    year: 2024
+    topics: [other]
+    gs_id: tkaPQYYpVKoC
     pdf: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10473174
-    bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:Z2t2kFPAFEgJ:scholar.google.com/&output=citation&scisdr=ClHstp_fEMLgncEHT3Q:AFWwaeYAAAAAZmIBV3Ra89LgfggXpLuWGKWyOlU&scisig=AFWwaeYAAAAAZmIBV0YmWVrhJGF_3sxEAygafT4&scisf=4&ct=citation&cd=-1&hl=zh-CN
     image: ./assets/img/pics/LiuD03.png
     others: vol. 8, no. 4, pp. 2749-2761, 2024
 
   - title: "Dynamic Model Interpretation-Guided Online Active Learning Scheme for Real-Time Safety Assessment"
-    authors: Xiao He, <strong>Zeyi Liu</strong> 
+    authors: Xiao He, <strong>Zeyi Liu</strong>
     conference_short: IEEE TCYB
     conference: "IEEE Transactions on Cybernetics"
+    year: 2024
+    topics: [rtsa]
+    selected: true
+    gs_id: t6usbXjVLHcC
     notes: CAA-A, CCF-B
     pdf: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10375819
-    bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:rHvhuErZgP0J:scholar.google.com/&output=citation&scisdr=ClGW_-5_EMLgnnPmNLI:AFWwaeYAAAAAZdDgLLK0sZInmgNg54q6F9m7mZQ&scisig=AFWwaeYAAAAAZdDgLHhYXqX3l0z-Nd1l2Dg_dWg&scisf=4&ct=citation&cd=-1&hl=zh-CN
     code: https://github.com/liuzy0708/DMI-LS-Demo
     image: ./assets/img/pics/LiuZY08.png
     others: vol. 54, no. 5, pp. 2734-2745, 2024
 
   - title: "Evidential Ensemble Preference-guided Learning Approach for Real-time Multi-mode Fault Diagnosis"
-    authors: <strong>Zeyi Liu</strong>, Chen Li, Xiao He 
+    authors: <strong>Zeyi Liu</strong>, Chen Li, Xiao He
     conference_short: IEEE TII
     conference: "IEEE Transactions on Industrial Informatics"
+    year: 2024
+    topics: [fault]
+    gs_id: 1qzjygNMrQYC
     notes: CAA-A+
     pdf: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10342662
-    bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:A858-kw3Py8J:scholar.google.com/&output=citation&scisdr=ClGW_-5JEOeX6CMeGBk:AFWwaeYAAAAAZYMYABj2I3PK4GFdmOasDTZ-8Es&scisig=AFWwaeYAAAAAZYMYAJWgH01qSuwhYaPGEGQHf20&scisf=4&ct=citation&cd=-1&hl=zh-CN
     image: ./assets/img/pics/LiuZY09.png
     others: vol. 20, no. 4, pp. 5495-5504, 2024
 
   - title: "A Discrimination-Guided Active Learning Method Based on Marginal Representations for Industrial CFD"
-    authors: <strong>Zeyi Liu</strong>, Jingfei Zhang, Xiao He 
+    authors: <strong>Zeyi Liu</strong>, Jingfei Zhang, Xiao He
     conference_short: IEEE TASE
     conference: "IEEE Transactions on Automation Science and Engineering"
+    year: 2024
+    topics: [fault]
+    gs_id: M3NEmzRMIkIC
     notes: CAA-A+, CCF-B
     pdf: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10292791
-    bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:TmT0x9wGiq4J:scholar.google.com/&output=citation&scisdr=ClGW_-5JEOeX6CMRxFU:AFWwaeYAAAAAZYMX3FTjCYIoOKdbz4P6es3J3uQ&scisig=AFWwaeYAAAAAZYMX3L_ldFatA5OfWJ5B55zuboA&scisf=4&ct=citation&cd=-1&hl=zh-CN
     image: ./assets/img/pics/LiuZY06.png
     others: vol. 21, no. 4, pp. 6411-6422, 2024
 
   - title: "A Real-time Adaptive Fault Diagnosis Scheme for Dynamic System with Performance Degradation"
-    authors: Xiao He, Chen Li, <strong>Zeyi Liu</strong> 
+    authors: Xiao He, Chen Li, <strong>Zeyi Liu</strong>
     conference_short: IEEE TR
     conference: "IEEE Transactions on Reliability"
+    year: 2024
+    topics: [fault]
+    gs_id: maZDTaKrznsC
     notes: CAA-A, CCF-C
     pdf: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10297982
-    bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:9m8BujBkfDcJ:scholar.google.com/&output=citation&scisdr=ClGW_-5JEOeX6CMRt_8:AFWwaeYAAAAAZYMXr_7nCOuukEw28In3Ej3d3NM&scisig=AFWwaeYAAAAAZYMXr8hV1KCG1D-uQRd_rkWT0XY&scisf=4&ct=citation&cd=-1&hl=en
     image: ./assets/img/pics/LiC02.png
     others: vol. 73, no. 2, pp. 1231-1244, 2024
 
   - title: "A Robust Evidential Multi-source Data Fusion Approach Based on CGT and Its Application in EEG"
-    authors: <strong>Zeyi Liu</strong>, Fuyuan Xiao, Chin-Teng Lin, Zehong Cao 
+    authors: <strong>Zeyi Liu</strong>, Fuyuan Xiao, Chin-Teng Lin, Zehong Cao
     conference_short: IEEE TSMCA
     conference: "IEEE Transactions on Systems, Man, and Cybernetics: Systems"
+    year: 2024
+    topics: [other]
+    gs_id: k_IJM867U9cC
     notes: CAA-A, CCF-B
     pdf: https://ieeexplore.ieee.org/document/10281376
-    bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:4uxSVxOjOIQJ:scholar.google.com/&output=citation&scisdr=ClHstp_fEMLgnp-LO5I:AFWwaeYAAAAAZTyNI5L5sRfiGs4n0hRADKBePSI&scisig=AFWwaeYAAAAAZTyNI1uYHWnHPfqeLTcS-7-Xb2k&scisf=4&ct=citation&cd=-1&hl=zh-CN
     image: ./assets/img/pics/Liu-Xiao02.png
     others: vol. 54, no. 2, pp. 729-740, 2024
 
   - title: "Dynamic Submodular-Based Learning Strategy in Imbalanced Drifting Streams for RTSA in Nonstationary Environments"
-    authors: <strong>Zeyi Liu</strong>, Xiao He 
+    authors: <strong>Zeyi Liu</strong>, Xiao He
     conference_short: IEEE TNNLS
     conference: "IEEE Transactions on Neural Networks and Learning Systems"
+    year: 2024
+    topics: [rtsa]
+    selected: true
+    gs_id: isC4tDSrTZIC
     notes: CAA-A, CCF-B
     pdf: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10195233
-    bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:CYNXg8zhtt8J:scholar.google.com/&output=citation&scisdr=ClEdj3QUEMLgnqb5m-Q:AFWwaeYAAAAAZQX_g-TTmN4I2IS-ZhrmCU8-zo0&scisig=AFWwaeYAAAAAZQX_g1ckzX2kUNvkOkR4mMQp7gQ&scisf=4&ct=citation&cd=-1&hl=zh-CN
     code: https://github.com/liuzy0708/DSLS-Demo
     image: ./assets/img/pics/LiuZY07.png
     others: vol. 35, no. 3, pp. 3038-3051, 2024
 
   - title: "Multi-Mode Fault Diagnosis Datasets of Gearbox Under Variable Working Conditions"
-    authors: Shijin Chen#, <strong>Zeyi Liu</strong>#, Xiao He, Dongliang Zou, Donghua Zhou 
+    authors: Shijin Chen#, <strong>Zeyi Liu</strong>#, Xiao He, Dongliang Zou, Donghua Zhou
     conference_short: DIB
     conference: "Data in Brief"
+    year: 2024
+    topics: [fault, survey]
+    selected: true
+    gs_id: Y5dfb0dijaUC
     notes: Data Article
-    pdf: https://pdf.sciencedirectassets.com/311593/AIP/1-s2.0-S2352340924004220/main.pdf?X-Amz-Security-Token=IQoJb3JpZ2luX2VjELj%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLWVhc3QtMSJHMEUCIQDD6RrbxyCKH0lP9DpaTU5dUvH9lhwbWZjlPl5dbvFXnwIge0qZQyYAxv11SIoL%2FldsFOKKw5XVhCTpko6S9aERlnsqvAUI8f%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAFGgwwNTkwMDM1NDY4NjUiDM7A3UawsMAIDcOJ0iqQBR3GroUIbHY83fA0FA2BrCVt6rZYtomiFFuRWGBgTmS%2Bs739rOE%2FgAuWzvoK8tc7KcweZaFCnhX%2F6BM0qLxser8xxvwvabzco31Iwh6r%2FZyy5cJBfQelDymvUmAOURWXqzIMvZi%2Fk80HY5xg%2FgK40E9Ov9A7mdnDORMOgZt6WSqV5XrPV6pV85xFfEttLrS70HLpl1QQVLHbA1A2ENNO8%2BTgzRY6DvX2XGOHKG8yEnwYMJHzcrNmAXDGYBoFVvjh1w2kbKzmVm1%2F8wXRMETAYJL8L3LdRZiaFY5jfXmT%2B8EfODZ3iWmtL9ldoKeZkDzxqw2IDy7eZW%2FpfHX0uXH4BAL1vY2%2Bp2wOlFtEaCw6itkIpDxbEs2YniobryMTs6IxxVjYDPIQAyU4HqEldhXAR8BESXEf18xNG3HpDMb3Ei1y8UqUD%2FQSz5CASbGXJSG7TqX9WhPBzYeaGTODBWrDBkO6E0HoHd3CJbem1n3Jd0VpAzIUEh%2FUvHGlNe7wTlX5zsQcr0XzqeZ%2Bx589yg7qkoQ3GMkZ4Xv34dMGLclCmYC6kqDoKWyp0x%2B4oBePuAj27yaYLcV2p1%2FpKCQ4nDj%2Fd5MygzKqcKeGLL1ouB6j9moEDgIEnKwnvIE52JAoeaLaS345FrPyzzBM2bP6r6KyxuGkR0%2FlGK3WJpQTiJgnRqDfhTi4fM1iyOQyHGsf8lzpVCGsRmadhpRVxvTE1yAmaCAYJGkqi4vV3pHkceLXPqxA41wfuDfenyKIj4DOKqnKeAxVW2knUyXis3tsEKUgAkNjNHiXwrMSrPh7zwszIlFrihSKB%2B4BNEtkBJnBr0jsWVav2VSvXYl7o%2BPL099XaX4u6gOA3otH0d0YRam92RvHMLCDhbEGOrEBpTsA5ff7Frh9pku83CJT%2FSfh6A%2FvYOD4CZW8mKJxcowKIV9Z1JwBe79nKfLQW70vBNuu3KsUd0OxFGeHtoHed%2BJdA6hR0soVjrX%2FKmY%2FiRYMEyTz77ae8AGsrPZFqop2VifNbYz4%2BdK3%2BdbdGIaBZaRk%2BfPEoQGFtgGxWVHfYKoI8iQAOwecQl%2FV2jjHR0F4%2Fme7guj2XzYegJOmBpuUbPTtl5OkctmWLCDTtvXOyFsg&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20240418T163407Z&X-Amz-SignedHeaders=host&X-Amz-Expires=300&X-Amz-Credential=ASIAQ3PHCVTY6KTNKTPM%2F20240418%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Signature=36669165805ba16195b02f955aacb6ae00a06bc1691b585052524ebdad0a159d&hash=3c62d9ceddb628834975a02f7566bbf0b21640a287357afd801ccf1d2efd4d00&host=68042c943591013ac2b2430a89b270f6af2c76d8dfd086a07176afe7c76c2c61&pii=S2352340924004220&tid=spdf-9ea9b1ae-06ea-4341-a6c4-12137d91b141&sid=e0c4f566539e4740c479a6048ba193548312gxrqa&type=client&tsoh=d3d3LnNjaWVuY2VkaXJlY3QuY29t&ua=190e585056585e04510f&rr=87660f7a9fc90982&cc=cn&kca=eyJrZXkiOiJUSXl6QllYNFNFeElUSXhkaWFWWWc5MXlIUmJrWllTRzNxNENBLzYwdFpEWjIvbkVQajE2Y2JjWkgyaWduNExWT3ZnVlNzOGdJTjhYU0Z4RW9JWHY2Tm1oTFp5UWZCMHBhcVpOYTR1cE1ndm90bVphTUpObDVDTEdrOGdiQUN4aGF3MjN1RnBzRjB6UFpvY1ljUXdsVDZSaFBzSjIrOHl5blR5eVVsUUpPbEZjN0hrdSIsIml2IjoiYTRmZTkwMTc5OTIwYzFiY2Y0ZTViNTk3OGNmNGFmYmUifQ==_1713458058160
-    bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:slUYKvyA8DQJ:scholar.google.com/&output=citation&scisdr=ClGW_-5JEOeX66ZApzk:AFWwaeYAAAAAZgZGvzgCAWApJ0ZpvbXRzjyRwLY&scisig=AFWwaeYAAAAAZgZGv6hgtbNS13R-z_btZZr3JDY&scisf=4&ct=citation&cd=-1&hl=zh-CN
+    pdf: https://www.sciencedirect.com/science/article/pii/S2352340924004220
     code: https://data.mendeley.com/datasets/p92gj2732w/2
     image: ./assets/img/pics/MCC5-Tsinghua-Gearbox.png
     others: vol. 54, no. 110453, 2024
-    
+
   - title: "Ivrr-PPG: An Illumination Variation Robust Remote-PPG Algorithm for Monitoring Heart Rate of Drivers"
-    authors: Ming Xu, Guang Zeng, Yongjun Song, Yue Cao, <strong>Zeyi Liu</strong>, Xiao He 
+    authors: Ming Xu, Guang Zeng, Yongjun Song, Yue Cao, <strong>Zeyi Liu</strong>, Xiao He
     conference_short: IEEE TIM
-    conference: IEEE Transactions on Instrumentation and Measurement
+    conference: "IEEE Transactions on Instrumentation and Measurement"
+    year: 2023
+    topics: [other]
+    gs_id: 7PzlFSSx8tAC
     notes: CAA-B
     pdf: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10113355
-    bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:IiYHJFGyAYIJ:scholar.google.com/&output=citation&scisdr=ClEdj3QUEMLgnqX9doQ:AFWwaeYAAAAAZQb7boTOK8bdc7lM7XGQ7X17PEU&scisig=AFWwaeYAAAAAZQb7bgfTCo-U0tFs2zYLK_n3zwI&scisf=4&ct=citation&cd=-1&hl=zh-CN
     image: ./assets/img/pics/XuM01-2.png
     others: vol. 72, no. 3515510, pp. 1-10, 2023
 
   - title: "Real-Time Safety Assessment for Dynamic Systems with Limited Memory and Annotations"
-    authors: <strong>Zeyi Liu</strong>, Xiao He 
+    authors: <strong>Zeyi Liu</strong>, Xiao He
     conference_short: IEEE TITS
-    conference: IEEE Transactions on Intelligent Transportation Systems
+    conference: "IEEE Transactions on Intelligent Transportation Systems"
+    year: 2023
+    topics: [rtsa]
+    gs_id: mVmsd5A6BfQC
     notes: CAA-A, CCF-B
     pdf: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10105849
-    bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:iak8c4J4RUIJ:scholar.google.com/&output=citation&scisdr=ClGd7gItEMLgnqX9oZA:AFWwaeYAAAAAZQb7uZDH0NhuO9tTWPZFJsKXI0M&scisig=AFWwaeYAAAAAZQb7uS5D53dfiKBnQXq9zrJoCH8&scisf=4&ct=citation&cd=-1&hl=zh-CN
     code: https://github.com/liuzy0708/Awesome_OL
     image: ./assets/img/pics/LiuZY05.png
     others: vol. 24, no. 9, pp. 10076-10086, Sept. 2023
 
   - title: "An Online Active Broad Learning Approach for RTSA of Dynamic Systems in Nonstationary Environments"
-    authors: <strong>Zeyi Liu</strong>, Yi Zhang, Zhongjun Ding, Xiao He 
+    authors: <strong>Zeyi Liu</strong>, Yi Zhang, Zhongjun Ding, Xiao He
     conference_short: IEEE TNNLS
-    conference: IEEE Transactions on Neural Networks and Learning Systems
+    conference: "IEEE Transactions on Neural Networks and Learning Systems"
+    year: 2023
+    topics: [rtsa]
+    gs_id: roLk4NBRz8UC
     notes: CAA-A, CCF-B
     pdf: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9960812
-    bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:l5vNjiseb9sJ:scholar.google.com/&output=citation&scisdr=ClGd7gItEMLgnqX6uTY:AFWwaeYAAAAAZQb8oTYXSnmTbXoZKR5slsEE23I&scisig=AFWwaeYAAAAAZQb8obR2JpC7rZDwBE1KRX2LNnQ&scisf=4&ct=citation&cd=-1&hl=zh-CN
     image: ./assets/img/pics/LiuZY03.png
     others: vol. 34, no. 10, pp. 6714-6724, 2023
 
   - title: "RMFD with Limited Expert Interaction: A Multicriteria Active Learning Approach Based on BLS"
-    authors: <strong>Zeyi Liu</strong>, Jingfei Zhang, Xiao He, Qinghua Zhang, Guoxi Sun, Donghua Zhou 
+    authors: <strong>Zeyi Liu</strong>, Jingfei Zhang, Xiao He, Qinghua Zhang, Guoxi Sun, Donghua Zhou
     conference_short: IEEE TCST
-    conference: IEEE Transactions on Control Systems Technology
+    conference: "IEEE Transactions on Control Systems Technology"
+    year: 2023
+    topics: [fault]
+    selected: true
+    gs_id: UeHWp8X0CEIC
     notes: CAA-A
     pdf: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9869794
-    bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:MrFUV4Wr650J:scholar.google.com/&output=citation&scisdr=ClGd7gItEMLgnqX7PDM:AFWwaeYAAAAAZQb9JDMOy95c2SV9wYDkr7KyUJs&scisig=AFWwaeYAAAAAZQb9JOhbgRYOJsw8Y9xvkFqUOk0&scisf=4&ct=citation&cd=-1&hl=zh-CN
     image: ./assets/img/pics/LiuZY04.png
     others: vol. 31, no. 2, pp. 953-960, 2023
 
   - title: "Measure-Based GDM with Principle-Guided Social Interaction Influence for Incomplete Information: A Game Theoretic Perspective"
-    authors: <strong>Zeyi Liu</strong>, Yong Deng, Ronald R. Yager 
+    authors: <strong>Zeyi Liu</strong>, Yong Deng, Ronald R. Yager
     conference_short: IEEE TFS
-    conference: IEEE Transactions on Fuzzy Systems
+    conference: "IEEE Transactions on Fuzzy Systems"
+    year: 2022
+    topics: [other]
+    gs_id: Y0pCki6q_DkC
     notes: CAA-A, CCF-B
     pdf: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9330576
-    bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:k1v8nGffT9kJ:scholar.google.com/&output=citation&scisdr=ClGd7gItEMLgnqX4RJA:AFWwaeYAAAAAZQb-XJDZfTcKjytTMU8_6x4DAlE&scisig=AFWwaeYAAAAAZQb-XDJqw8nEVyBbUuUa9tNeP4s&scisf=4&ct=citation&cd=-1&hl=zh-CN
     image: ./assets/img/pics/LiuD02-2.png
     others: vol. 30, no. 4, pp. 1149-1163, 2022
 
   - title: "Safety Assessment of Dynamic Systems: An Evidential Group Interaction-Based Fusion Design"
-    authors: <strong>Zeyi Liu</strong>, Yong Deng, Yi Zhang, Zhongjun Ding, Xiao He 
+    authors: <strong>Zeyi Liu</strong>, Yong Deng, Yi Zhang, Zhongjun Ding, Xiao He
     conference_short: IEEE TIM
-    conference: IEEE Transactions on Instrumentation and Measurement
+    conference: "IEEE Transactions on Instrumentation and Measurement"
+    year: 2021
+    topics: [rtsa]
+    gs_id: u-x6o8ySG0sC
     notes: CAA-B
-    pdf: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9330576
-    bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:Y6vwElTiMC0J:scholar.google.com/&output=citation&scisdr=ClGd7gItEMLgnqX4-3M:AFWwaeYAAAAAZQb-43MNldblGAoNcFv8zQ519YQ&scisig=AFWwaeYAAAAAZQb-48kVL6N2fCs6QW2FP968RHc&scisf=4&ct=citation&cd=-1&hl=zh-CN
+    pdf: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=sRkvMF8AAAAJ&citation_for_view=sRkvMF8AAAAJ:u-x6o8ySG0sC
     image: ./assets/img/pics/LiuZY01.png
     others: vol. 70, no. 3523014, pp. 1-14, 2021
 
   - title: "A Generalized Golden Rule Representative Value for Multiple-Criteria Decision Analysis"
-    authors: <strong>Zeyi Liu</strong>, Fuyuan Xiao, Chin-Teng Lin, Byeong Ho Kang, Zehong Cao 
+    authors: <strong>Zeyi Liu</strong>, Fuyuan Xiao, Chin-Teng Lin, Byeong Ho Kang, Zehong Cao
     conference_short: IEEE TSMCA
     conference: "IEEE Transactions on Systems, Man, and Cybernetics: Systems"
+    year: 2021
+    topics: [other]
+    gs_id: Se3iqnhoufwC
     notes: CAA-A, CCF-B
     pdf: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8734878
-    bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:ydXtqqrPWmYJ:scholar.google.com/&output=citation&scisdr=ClGd7gItEMLgnqQGLJE:AFWwaeYAAAAAZQcANJFXVwaDG0aNIhKfso7JTwY&scisig=AFWwaeYAAAAAZQcANBn0giqeR9Z1x08v467sdy0&scisf=4&ct=citation&cd=-1&hl=zh-CN
     image: ./assets/img/pics/LiuXiao05.png
     others: vol. 70, no. 5, pp. 3193-3204, 2021
 
   - title: "Network-Based Evidential Three-Way Theoretic Model for Large-Scale Group Decision Analysis"
-    authors: <strong>Zeyi Liu</strong>, Xiao He, Yong Deng 
+    authors: <strong>Zeyi Liu</strong>, Xiao He, Yong Deng
     conference_short: INS
-    conference: Information Sciences
+    conference: "Information Sciences"
+    year: 2021
+    topics: [other]
+    gs_id: 9yKSN-GCB0IC
     notes: CAA-A+, CCF-B
-    pdf:
-    bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:jNfh_kfm74QJ:scholar.google.com/&output=citation&scisdr=ClGd7gItEMLgnqQG5YM:AFWwaeYAAAAAZQcA_YP7HPPmJiIZ1Y6tqiftdy0&scisig=AFWwaeYAAAAAZQcA_d1DReor5J6fOuAdrEgnEKc&scisf=4&ct=citation&cd=-1&hl=zh-CN
+    pdf: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=sRkvMF8AAAAJ&citation_for_view=sRkvMF8AAAAJ:9yKSN-GCB0IC
     image: ./assets/img/pics/LiuD01.png
     others: vol. 547, pp. 689-709, 2021
 
   - title: "A Dynamic Group MCDM Model with Intuitionistic Fuzzy Set: Perspective of Alternative Queuing Method"
-    authors: Ran Tao, <strong>Zeyi Liu</strong>, Rui Cai, Kanghao Cheong 
+    authors: Ran Tao, <strong>Zeyi Liu</strong>, Rui Cai, Kanghao Cheong
     conference_short: INS
-    conference: Information Sciences
+    conference: "Information Sciences"
+    year: 2021
+    topics: [other]
+    gs_id: nqdriD65xNoC
     notes: CAA-A+, CCF-B
-    pdf:
-    bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:TlWp1GCn0LoJ:scholar.google.com/&output=citation&scisdr=ClGd7gItEMLgnqQH3R4:AFWwaeYAAAAAZQcBxR6EfGXijV6y3TBiJ_dExXs&scisig=AFWwaeYAAAAAZQcBxcnl5VKBAjKsT_j2_aLAv_I&scisf=4&ct=citation&cd=-1&hl=zh-CN
+    pdf: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=sRkvMF8AAAAJ&citation_for_view=sRkvMF8AAAAJ:nqdriD65xNoC
     image: ./assets/img/pics/TaoR01.png
     others: vol. 555, pp. 85-103, 2021
-
-  # - title: "An Interval-Valued Exceedance Method in MCDM with Uncertain Satisfactions"
-  #   authors: <strong>Zeyi Liu</strong>, Fuyuan Xiao 
-  #   conference_short: IJIS
-  #   conference: International Journal of Intelligent Systems
-  #   notes: CAA-A, CCF-C
-  #   pdf:
-  #   bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:maxi94TcnpAJ:scholar.google.com/&output=citation&scisdr=ClGd7gItEMLgnqQEibU:AFWwaeYAAAAAZQcCkbVLYfp9KeEwONFZ14bUWYE&scisig=AFWwaeYAAAAAZQcCkejd8-z0bf8ua9ds1UPMVk8&scisf=4&ct=citation&cd=-1&hl=zh-CN
-  #   image: ./assets/img/pics/LiuXiao03.png
-  #   others: vol. 34, no. 10, pp. 2676-2691, 2019
 
 Conference:
 
   - title: "Towards Next-Generation Intelligent Maintenance: Collaborative Fusion of Large and Small Models"
     authors: Xiaoyi Yuan, Qiming Huang, Mingqing Guo, Huiming Ma, Ming Xu, <strong>Zeyi Liu</strong>, Xiao He
     conference_short: CAA SAFEPROCESS 2025
-    conference: 2025 CAA Symposium on Fault Detection, Supervision, and Safety for Technical Processes
+    conference: "2025 CAA Symposium on Fault Detection, Supervision, and Safety for Technical Processes"
+    year: 2025
+    topics: [fault]
+    gs_id: WwIwg2wKZ0QC
     notes: CAA-A
     pdf: https://ieeexplore.ieee.org/document/11268134
-    bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:OEJcrr_cd50J:scholar.google.com/&output=citation&scisdr=CgIXbDgvEJft0KS_--M:AAZF9b8AAAAAaGS54-P0GTcF4vhwAV29glgpsF8&scisig=AAZF9b8AAAAAaGS542Sg2UWJpJi7MJ8ntY2vKK0&scisf=4&ct=citation&cd=-1&hl=zh-CN
     image: ./assets/img/pics/YuanXYC01.png
-    others:
+    others: 2025
 
   - title: "Lite-RVFL: A Lightweight Random Vector Functional-Link Neural Network for Learning Under Concept Drift"
-    authors: Songqiao Hu, <strong>Zeyi Liu</strong>, Xiao He 
+    authors: Songqiao Hu, <strong>Zeyi Liu</strong>, Xiao He
     conference_short: CAA SAFEPROCESS 2025
-    conference: 2025 CAA Symposium on Fault Detection, Supervision, and Safety for Technical Processes
+    conference: "2025 CAA Symposium on Fault Detection, Supervision, and Safety for Technical Processes"
+    year: 2025
+    topics: [rtsa]
+    gs_id: lg2tdxc6qMwC
     notes: CAA-A, Finalist of Fang Chong-Zhi Best Paper Award
     pdf: https://ieeexplore.ieee.org/document/11268084
-    bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:HZd7_qhKmhkJ:scholar.google.com/&output=citation&scisdr=CgIXbDgvEJft0KS_KG4:AAZF9b8AAAAAaGS5MG6zRl4Kf-JIYdL3vPm3sVI&scisig=AAZF9b8AAAAAaGS5MEejvrgV15ZAxmfjUWXTE-E&scisf=4&ct=citation&cd=-1&hl=zh-CN
     image: ./assets/img/pics/HuSQC02.png
     code: https://github.com/songqiaohu/Lite-RVFL
-    others:  
+    others: 2025
 
   - title: "Rethinking the Role of Operating Conditions for Learning-based Multi-condition Fault Diagnosis"
     authors: Pengyu Han, <strong>Zeyi Liu</strong>, Shijin Chen, Dongliang Zou, Xiao He
     conference_short: CAA SAFEPROCESS 2025
-    conference: 2025 CAA Symposium on Fault Detection, Supervision, and Safety for Technical Processes
+    conference: "2025 CAA Symposium on Fault Detection, Supervision, and Safety for Technical Processes"
+    year: 2025
+    topics: [fault]
+    gs_id: Vr2j17o0sqMC
     notes: CAA-A, Finalist of Fang Chong-Zhi Best Paper Award
     pdf: https://ieeexplore.ieee.org/document/11268179
-    bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:cJUYYZ6K1MAJ:scholar.google.com/&output=citation&scisdr=CgIXbDgvEJft0KS8Jc4:AAZF9b8AAAAAaGS6Pc4yBdkFbRMwp88l_zasX0Y&scisig=AAZF9b8AAAAAaGS6PduzkEAc2KuwUSjC8ZHIwck&scisf=4&ct=citation&cd=-1&hl=zh-CN
     image: ./assets/img/pics/HanPYC02.png
-    others: 
-
+    others: 2025
 
   - title: "Online Dynamic Semi-supervised Broad Learning System for RTFD with Variable Working Conditions"
-    authors: <strong>Zeyi Liu</strong>, Pengyu Han, Wei Li, Shijin Chen, Xiao He 
+    authors: <strong>Zeyi Liu</strong>, Pengyu Han, Wei Li, Shijin Chen, Xiao He
     conference_short: CPCC 2024
-    conference: The 34th Chinese Process Control Conference
+    conference: "The 34th Chinese Process Control Conference"
+    year: 2024
+    topics: [fault]
     notes: CAA-A, Nomination of Zhang Zhongjun Best Paper Award
-    pdf: 
-    bibtex: 
     image: ./assets/img/pics/CPCC2024.png
-    others: 
+    others: 2024
 
   - title: "RTSA of Dynamic Systems in Non-Stationary Environments: A Review of Methods and Techniques"
-    authors: <strong>Zeyi Liu</strong>, Songqiao Hu, Xiao He 
+    authors: <strong>Zeyi Liu</strong>, Songqiao Hu, Xiao He
     conference_short: CAA SAFEPROCESS 2023
-    conference: 2023 CAA Symposium on Fault Detection, Supervision, and Safety for Technical Processes
+    conference: "2023 CAA Symposium on Fault Detection, Supervision, and Safety for Technical Processes"
+    year: 2023
+    topics: [rtsa, survey]
+    gs_id: QIV2ME_5wuYC
     notes: Survey, CAA-A
     pdf: https://ieeexplore.ieee.org/abstract/document/10295743
-    bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:p2KIc4NhSDEJ:scholar.google.com/&output=citation&scisdr=ClGd7gItEMLgnqQCKHg:AFWwaeYAAAAAZQcEMHizlw9uCIdRktJJ6j5is7w&scisig=AFWwaeYAAAAAZQcEMEN8rJGQWlLu4oQEzhPpV0I&scisf=4&ct=citation&cd=-1&hl=zh-CN
     image: ./assets/img/pics/LiuZY-C-01.png
-    others:
-
-  # - title: "An Evidential Real-Time Multi-Mode Fault Diagnosis Approach Based on Broad Learning System"
-  #   authors: Chen Li, <strong>Zeyi Liu</strong>, Xiao He 
-  #   conference_short: CPCC 2023
-  #   conference: The 34th Chinese Process Control Conference
-  #   notes: CAA-A
-  #   pdf: https://arxiv.org/abs/2305.00169
-  #   bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:W_Z8ektBnBIJ:scholar.google.com/&output=citation&scisdr=ClGd7gItEMLgnqQF0rI:AFWwaeYAAAAAZQcDyrIwUH3Zb1k5idjPwXbXh-Y&scisig=AFWwaeYAAAAAZQcDyuFqRYcwdSWa25t2gDGrwJo&scisf=4&ct=citation&cd=-1&hl=zh-CN
-  #   image: ./assets/img/pics/LiC-C-01.png
-  #   others:
-
-  # - title: "A Bearing Fault Diagnosis Method Based on Active Learning by Feature Interpolation"
-  #   authors: Mengfei Mao, <strong>Zeyi Liu</strong>, Xiao He 
-  #   conference_short: CPCC 2022
-  #   conference: The 33th Chinese Process Control Conference
-  #   notes: CAA-A
-  #   image: ./assets/img/pics/MaoMF01.png
-    
-  # - title: "Confusion Model for Real-Drift Detection in Chunk Data Streams"
-  #   authors: Songqiao Hu, <strong>Zeyi Liu</strong>, Xiao He 
-  #   conference_short: S-CUBE 2023
-  #   conference: Proceedings of 13th EAI International Conference on Sensor Systems and Software
-  #   notes:
-  #   pdf: https://link.springer.com/chapter/10.1007/978-3-031-34899-0_13
-  #   bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:rrktKAj3TSoJ:scholar.google.com/&output=citation&scisdr=ClGd7gItEMLgnqQCldU:AFWwaeYAAAAAZQcEjdVwEY6SFNrI-RJwDMttjCU&scisig=AFWwaeYAAAAAZQcEjSXW2WT57J-GMnh8i8KFVGw&scisf=4&ct=citation&cd=-1&hl=zh-CN
-  #   image: ./assets/img/pics/HuS01.png
-
- #   bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:h8CyKaadpJMJ:scholar.google.com/&output=citation&scisdr=ClGd7gItEMLgnqQPcZ0:AFWwaeYAAAAAZQcJaZ3QijgvzOXOFWmHlr5SvvY&scisig=AFWwaeYAAAAAZQcJaRBRcdtVxjS1j-nTwHt6Dz8&scisf=4&ct=citation&cd=-1&hl=zh-CN
- #   image: ./assets/img/pics/LiuXiao02.png
- #   others: vol. 21, no. 211, pp. 1-16, 2019
+    others: 2023

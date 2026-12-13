@@ -15,6 +15,8 @@ from scholarly import MaxTriesExceededException, ProxyGenerator, scholarly
 AUTHOR_ID = 'sRkvMF8AAAAJ'
 MTL_PUBLICATION_ID = f'{AUTHOR_ID}:zYLM7Y9cAGgC'
 RESULTS_DIR = Path(__file__).resolve().parent / 'results'
+SITE_DIR = Path(__file__).resolve().parent.parent / '_site'
+SITE_RESULTS_DIR = SITE_DIR / 'google_scholar_crawler' / 'results'
 PROFILE_URL = f'https://scholar.google.com/citations?hl=en&user={AUTHOR_ID}&pagesize=100'
 
 
@@ -157,6 +159,9 @@ def main(argv=None):
 
     try:
         save_outputs(outputs)
+        if SITE_DIR.is_dir():
+            save_outputs(outputs, results_dir=SITE_RESULTS_DIR)
+            logging.info('已同步最新数据到本地预览目录：%s', SITE_RESULTS_DIR)
     except (OSError, TypeError, ValueError):
         logging.error('保存结果失败，请检查 results 目录权限或磁盘空间。', exc_info=args.verbose)
         return 1

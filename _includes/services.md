@@ -1,253 +1,187 @@
-<h1 id="services"></h1>
-
-<h2 style="margin: 60px 0px 10px;">📜 Services</h2>
-
-<style>
-.service-card {
-  background: #fff;
-  border: 1px solid #e0e0e0;
-  border-radius: 10px;
-  padding: 20px;
-  margin-bottom: 20px;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
-  transition: all 0.3s ease;
-}
-
-.service-card:hover {
-  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.15);
-}
-
-.service-title {
-  color: #667eea;
-  margin-top: 0;
-  border-bottom: 2px solid #667eea;
-  padding-bottom: 10px;
-  font-size: 22px;
-  margin-bottom: 15px;
-}
-
-.membership-badge {
-  display: inline-block;
-  background: linear-gradient(135deg, #667eea15 0%, #764ba215 100%);
-  border: 1px solid #667eea40;
-  border-radius: 8px;
-  padding: 10px 15px;
-  margin: 5px 5px 5px 0;
-  font-size: 20px;
-  color: #2c3e50;
-}
-
-.student-card {
-  background: #f8f9fa;
-  border-left: 3px solid #667eea;
-  border-radius: 6px;
-  padding: 12px 15px;
-  margin-bottom: 10px;
-  font-size: 20px;
-}
-
-.student-name {
-  font-weight: 600;
-  color: #667eea;
-}
-
-.student-info {
-  color: #666;
-  font-size: 20px;
-  margin-top: 3px;
-}
-
-.journal-badge, .conference-badge {
-  display: inline-block;
-  background: #f0f0f0;
-  border: 1px solid #ddd;
-  border-radius: 6px;
-  padding: 6px 12px;
-  margin: 4px 4px 4px 0;
-  font-size: 20px;
-  color: #555;
-  transition: all 0.2s ease;
-}
-
-.journal-badge:hover, .conference-badge:hover {
-  background: #667eea;
-  color: #fff;
-  border-color: #667eea;
-  transform: translateY(-2px);
-}
-
-.talk-item {
-  background: #f8f9fa;
-  border-left: 3px solid #667eea;
-  border-radius: 6px;
-  padding: 15px;
-  margin-bottom: 12px;
-  font-size: 20px;
-  line-height: 1.6;
-}
-
-.talk-title {
-  font-style: italic;
-  color: #2c3e50;
-  font-weight: 500;
-  margin-bottom: 5px;
-}
-
-.talk-venue {
-  color: #666;
-  font-size: 20px;
-}
-</style>
-
-<div class="service-card">
-  <h3 class="service-title">🏛️ Social Membership</h3>
-  <div>
-    <span class="membership-badge"><strong>Member</strong> of Chinese Association of Automation (CAA)</span>
-    <span class="membership-badge"><strong>Member</strong> of Chinese Association for Artificial Intelligence (CAAI)</span>
-    <span class="membership-badge"><strong>Member</strong> of China Computer Federation (CCF)</span>
+<section id="services" class="content-section">
+  <div class="section-head">
+    <h2 class="section-title"><i class="fa-solid fa-landmark section-icon"></i>Academic Services</h2>
   </div>
-</div>
 
-<div class="service-card">
-  <h3 class="service-title">👥 Student Mentoring Assistance</h3>
-  <div class="student-card">
-  <div class="student-name">Changhao Hu</div>
-    <div class="student-info">Zhejiang University | Undergraduate Student | 2026.1-Present</div>
-</div>
-  <div class="student-card">
-    <div class="student-name">Jiaming Liu</div>
-    <div class="student-info">Beihang University | Undergraduate Student | 2025.7-Present</div>
-  </div>
-  <div class="student-card">
-    <div class="student-name">Jixin Xiao</div>
-    <div class="student-info">Tsinghua University | Undergraduate Student | 2025.5-2026.2</div>
-  </div>
-  <div class="student-card">
-    <div class="student-name">Songqiao Hu</div>
-    <div class="student-info">Tsinghua University | Undergraduate Student & Ph.D Candidate | 2022.7-Present</div>
-  </div>
-  <div class="student-card">
-    <div class="student-name">Pengyu Han</div>
-    <div class="student-info">Tsinghua University | Undergraduate Student & Ph.D Candidate | 2022.9-Present</div>
-  </div>
-  <div class="student-card">
-    <div class="student-name">Chen Li</div>
-    <div class="student-info">Tsinghua University | Graduate Student | 2022.5-2023.7</div>
-  </div>
-  <div class="student-card">
-    <div class="student-name">Guokai Yan</div>
-    <div class="student-info">Tsinghua University | Undergraduate Student | 2022.5-2022.7</div>
-  </div>
-  <div class="student-card">
-    <div class="student-name">Mengfei Mao</div>
-    <div class="student-info">Chongqing University | Undergraduate Student | 2022.4-2022.6</div>
-  </div>
-</div>
+  <div class="service-stack">
+    <div class="service-panel">
+      <h3 class="panel-title"><i class="fa-solid fa-microphone-lines"></i> Invited Talks &amp; Presentations</h3>
+      <div class="talk-list">
+        <div class="talk-row">
+          <span class="talk-date">2026.05</span>
+          <div class="talk-body">
+            <div class="talk-title">Real-time Safety Assessment of Deep-sea Manned Submersibles in Non-stationary Environments <span class="meta-pill pill-award">Keynote</span></div>
+            <div class="talk-venue">CAA SAFEPROCESS 2026 · Taiyuan, Shanxi, China</div>
+          </div>
+        </div>
+        <div class="talk-row">
+          <span class="talk-date">2025.10</span>
+          <div class="talk-body">
+            <div class="talk-title">Real-time Safety Assessment of Dynamic Systems in Non-stationary Environments</div>
+            <div class="talk-venue">CAC 2025 · Harbin, Heilongjiang, China</div>
+          </div>
+        </div>
+        <div class="talk-row">
+          <span class="talk-date">2024.07</span>
+          <div class="talk-body">
+            <div class="talk-title">Online Dynamic Semi-supervised Broad Learning System for Real-time Fault Diagnosis with Variable Working Conditions</div>
+            <div class="talk-venue">CPCC 2024 · Sanya, Hainan, China</div>
+          </div>
+        </div>
+        <div class="talk-row">
+          <span class="talk-date">2024.05</span>
+          <div class="talk-body">
+            <div class="talk-title">Real-time Safety Assessment of Dynamic Systems: Research Paradigms, Analysis, and Challenges</div>
+            <div class="talk-venue">ICAIS &amp; ISAS 2024 · Chongqing, China</div>
+          </div>
+        </div>
+        <div class="talk-row">
+          <span class="talk-date">2023.09</span>
+          <div class="talk-body">
+            <div class="talk-title">Real-time Safety Assessment of Dynamic Systems in Non-stationary Environments: A Review of Methods and Techniques</div>
+            <div class="talk-venue">CAA SAFEPROCESS 2023 · Yibin, Sichuan, China</div>
+          </div>
+        </div>
+      </div>
+    </div>
 
-<div class="service-card">
-  <h3 class="service-title">📚 Journal Reviewers</h3>
-  <div style="line-height: 2;">
-    <span class="journal-badge">IEEE Transactions on Pattern Analysis and Machine Intelligence</span>
-    <span class="journal-badge">IEEE Transactions on Knowledge and Data Engineering</span>
-    <span class="journal-badge">IEEE Transactions on Neural Networks and Learning Systems</span>
-    <span class="journal-badge">IEEE Transactions on Automation Science and Engineering</span>
-    <span class="journal-badge">IEEE Transactions on Systems, Man and Cybernetics: Systems</span>
-    <span class="journal-badge">IEEE/ASME Transactions on Mechatronics</span>
-    <span class="journal-badge">IEEE Transactions on Instrumentation & Measurement</span>
-    <span class="journal-badge">IEEE Transactions on Industrial Informatics</span>
-    <span class="journal-badge">IEEE Transactions on Industrial Electronics</span>
-    <span class="journal-badge">IEEE Transactions on Mobile Computing</span>
-    <span class="journal-badge">IEEE Transactions on Reliability</span>
-    <span class="journal-badge">IEEE Transactions on Cybernetics</span>
-    <span class="journal-badge">IEEE Robotics and Automation Letters</span>
-    <span class="journal-badge">ACM Transactions on Knowledge Discovery from Data</span>
-    <span class="journal-badge">Engineering Applications of Artificial Intelligence</span>
-    <span class="journal-badge">Journal of Computational and Cognitive Engineering</span>
-    <span class="journal-badge">International Journal of Disaster Risk Science</span>
-    <span class="journal-badge">Journal of Harbin Engineering University</span>
-    <span class="journal-badge">Biomedical Signal Processing and Control</span>
-    <span class="journal-badge">Systems Science and Control Engineering</span>
-    <span class="journal-badge">Information Processing and Management</span>
-    <span class="journal-badge">Journal of Central South University</span>
-    <span class="journal-badge">Expert Systems With Applications</span>
-    <span class="journal-badge">Journal of the Franklin Institute</span>
-    <span class="journal-badge">Aerospace Science and Technology</span>
-    <span class="journal-badge">Control Engineering Practice</span>
-    <span class="journal-badge">Digital Chemical Engineering</span>
-    <span class="journal-badge">Measurement: Digitalization</span>
-    <span class="journal-badge">Knowledge-Based Systems</span>
-    <span class="journal-badge">Journal of Engineering</span>
-    <span class="journal-badge">IEEE Sensors Journal</span>
-    <span class="journal-badge">Information Sciences</span>
-    <span class="journal-badge">Scientific Reports</span>
-    <span class="journal-badge">ISA Transactions</span>
-    <span class="journal-badge">Renewable Energy</span>
-    <span class="journal-badge">Neural Networks</span>
-    <span class="journal-badge">Data in Brief</span>
-    <span class="journal-badge">Neurocomputing</span>
-    <span class="journal-badge">Measurement</span>
-    <span class="journal-badge">Energy</span>
-    <span class="journal-badge">Heliyon</span>
+    <div class="service-two-col">
+      <div class="service-panel">
+        <h3 class="panel-title"><i class="fa-solid fa-users-gear"></i> Organizing &amp; Memberships</h3>
+        <ul class="compact-bullets">
+          <li>Invited Session Organizer for <strong>ICAIS &amp; ISAS 2024</strong></li>
+          <li>Co-Chair of <em>Learning-based Real-time Fault Diagnosis and Safety Control</em> Session, <strong>ICAIS &amp; ISAS 2024</strong></li>
+          <li><strong>Member</strong>, Institute of Electrical and Electronics Engineers (IEEE)</li>
+          <li><strong>Member</strong>, Chinese Association of Automation (CAA)</li>
+          <li><strong>Member</strong>, Chinese Association for Artificial Intelligence (CAAI)</li>
+          <li><strong>Member</strong>, China Computer Federation (CCF)</li>
+        </ul>
+      </div>
+
+      <div class="service-panel">
+        <h3 class="panel-title"><i class="fa-solid fa-clipboard-check"></i> Conference Reviewer / PC Member</h3>
+        <div class="chip-cloud">
+          <span class="venue-chip chip-accent">IROS 2025, 2026</span>
+          <span class="venue-chip chip-accent">ACM SIGKDD 2024</span>
+          <span class="venue-chip">MIND 2025</span>
+          <span class="venue-chip">ICCA 2024</span>
+          <span class="venue-chip">IEEE CAI 2024</span>
+          <span class="venue-chip">IEEE CEC 2022, 2023</span>
+          <span class="venue-chip">FUZZ-IEEE 2022, 2023</span>
+          <span class="venue-chip">IJCNN 2022</span>
+          <span class="venue-chip">CCC 2022, 2023</span>
+          <span class="venue-chip">CAC 2022, 2023</span>
+          <span class="venue-chip">CPCC 2023</span>
+          <span class="venue-chip">CAA SAFEPROCESS 2023</span>
+          <span class="venue-chip">FASTA 2024</span>
+          <span class="venue-chip">ICAIS &amp; ISAS 2024</span>
+          <span class="venue-chip">ASCC 2024</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="service-panel">
+      <div class="panel-head-inline">
+        <h3 class="panel-title"><i class="fa-solid fa-book-bookmark"></i> Journal Reviewer</h3>
+        <span class="panel-count">43 journals</span>
+      </div>
+      <div class="chip-cloud">
+        <span class="venue-chip chip-accent">IEEE Transactions on Pattern Analysis and Machine Intelligence</span>
+        <span class="venue-chip chip-accent">IEEE Transactions on Knowledge and Data Engineering</span>
+        <span class="venue-chip chip-accent">IEEE Transactions on Neural Networks and Learning Systems</span>
+        <span class="venue-chip chip-accent">IEEE Transactions on Automation Science and Engineering</span>
+        <span class="venue-chip chip-accent">IEEE Transactions on Systems, Man, and Cybernetics: Systems</span>
+        <span class="venue-chip chip-accent">IEEE/ASME Transactions on Mechatronics</span>
+        <span class="venue-chip chip-accent">IEEE Transactions on Cybernetics</span>
+        <span class="venue-chip chip-accent">IEEE Transactions on Industrial Informatics</span>
+        <span class="venue-chip chip-accent">IEEE Transactions on Industrial Electronics</span>
+        <span class="venue-chip chip-accent">IEEE Transactions on Mobile Computing</span>
+        <span class="venue-chip chip-accent">IEEE Robotics and Automation Letters</span>
+        <span class="venue-chip chip-accent">IEEE/CAA Journal of Automatica Sinica</span>
+        <span class="venue-chip chip-accent">IEEE Transactions on Instrumentation and Measurement</span>
+        <span class="venue-chip chip-accent">IEEE Transactions on Reliability</span>
+        <span class="venue-chip chip-accent">ACM Transactions on Knowledge Discovery from Data</span>
+        <span class="venue-chip journal-extra is-hidden">Engineering Applications of Artificial Intelligence</span>
+        <span class="venue-chip journal-extra is-hidden">Journal of Computational and Cognitive Engineering</span>
+        <span class="venue-chip journal-extra is-hidden">International Journal of Disaster Risk Science</span>
+        <span class="venue-chip journal-extra is-hidden">International Journal of Intelligent Systems</span>
+        <span class="venue-chip journal-extra is-hidden">Journal of Harbin Engineering University</span>
+        <span class="venue-chip journal-extra is-hidden">Biomedical Signal Processing and Control</span>
+        <span class="venue-chip journal-extra is-hidden">Systems Science and Control Engineering</span>
+        <span class="venue-chip journal-extra is-hidden">Information Processing and Management</span>
+        <span class="venue-chip journal-extra is-hidden">Journal of Central South University</span>
+        <span class="venue-chip journal-extra is-hidden">Expert Systems With Applications</span>
+        <span class="venue-chip journal-extra is-hidden">Journal of the Franklin Institute</span>
+        <span class="venue-chip journal-extra is-hidden">Aerospace Science and Technology</span>
+        <span class="venue-chip journal-extra is-hidden">Control Engineering Practice</span>
+        <span class="venue-chip journal-extra is-hidden">Digital Chemical Engineering</span>
+        <span class="venue-chip journal-extra is-hidden">Measurement: Digitalization</span>
+        <span class="venue-chip journal-extra is-hidden">Knowledge-Based Systems</span>
+        <span class="venue-chip journal-extra is-hidden">Journal of Engineering</span>
+        <span class="venue-chip journal-extra is-hidden">IEEE Sensors Journal</span>
+        <span class="venue-chip journal-extra is-hidden">Information Sciences</span>
+        <span class="venue-chip journal-extra is-hidden">Scientific Reports</span>
+        <span class="venue-chip journal-extra is-hidden">ISA Transactions</span>
+        <span class="venue-chip journal-extra is-hidden">Renewable Energy</span>
+        <span class="venue-chip journal-extra is-hidden">Neural Networks</span>
+        <span class="venue-chip journal-extra is-hidden">Data in Brief</span>
+        <span class="venue-chip journal-extra is-hidden">Neurocomputing</span>
+        <span class="venue-chip journal-extra is-hidden">Measurement</span>
+        <span class="venue-chip journal-extra is-hidden">Energy</span>
+        <span class="venue-chip journal-extra is-hidden">Heliyon</span>
+      </div>
+      <div class="expand-bar expand-bar-compact">
+        <button type="button" class="expand-btn" data-toggle-group="journal-extra" data-label-more="Show all 43 journals (+28)" data-label-less="Show selected IEEE/ACM journals">
+          <span>Show all 43 journals (+28)</span>
+          <i class="fa-solid fa-chevron-down"></i>
+        </button>
+      </div>
+    </div>
+
+    <div class="service-panel">
+      <h3 class="panel-title"><i class="fa-solid fa-chalkboard-user"></i> Student Mentoring Assistance</h3>
+      <div class="mentee-grid">
+        <div class="mentee-item">
+          <div class="mentee-name">Junjie Ding</div>
+          <div class="mentee-meta">Tsinghua University · Undergrad · 2026.03 – Present</div>
+        </div>
+        <div class="mentee-item">
+          <div class="mentee-name">Yihui Zhang</div>
+          <div class="mentee-meta">Tsinghua University · Undergrad · 2026.03 – Present</div>
+        </div>
+        <div class="mentee-item">
+          <div class="mentee-name">Changhao Hu</div>
+          <div class="mentee-meta">Zhejiang University · Undergrad · 2026.01 – 2026.09</div>
+        </div>
+        <div class="mentee-item">
+          <div class="mentee-name">Jiaming Liu</div>
+          <div class="mentee-meta">Beihang University · Undergrad · 2025.07 – Present</div>
+        </div>
+        <div class="mentee-item">
+          <div class="mentee-name">Jixin Xiao</div>
+          <div class="mentee-meta">Tsinghua University · Undergrad · 2025.05 – 2026.02</div>
+        </div>
+        <div class="mentee-item">
+          <div class="mentee-name">Songqiao Hu</div>
+          <div class="mentee-meta">Tsinghua University · Undergrad &amp; Ph.D. Candidate · 2022.07 – Present</div>
+        </div>
+        <div class="mentee-item">
+          <div class="mentee-name">Pengyu Han</div>
+          <div class="mentee-meta">Tsinghua University · Undergrad &amp; Ph.D. Candidate · 2022.09 – Present</div>
+        </div>
+        <div class="mentee-item">
+          <div class="mentee-name">Chen Li</div>
+          <div class="mentee-meta">Tsinghua University · Graduate · 2022.05 – 2023.07</div>
+        </div>
+        <div class="mentee-item">
+          <div class="mentee-name">Guokai Yan</div>
+          <div class="mentee-meta">Tsinghua University · Undergrad · 2022.05 – 2022.07</div>
+        </div>
+        <div class="mentee-item">
+          <div class="mentee-name">Mengfei Mao</div>
+          <div class="mentee-meta">Chongqing University · Undergrad · 2022.04 – 2022.06</div>
+        </div>
+      </div>
+    </div>
   </div>
-</div>
-
-<div class="service-card">
-  <h3 class="service-title">🎯 Conference Reviewers/PC Member</h3>
-  <div style="line-height: 2;">
-    <span class="conference-badge">IROS 2025, 2026</span>
-    <span class="conference-badge">ACM SIGKDD 2024</span>
-    <span class="conference-badge">MIND 2025</span>
-    <span class="conference-badge">ICCA 2024</span>
-    <span class="conference-badge">IEEE CAI 2024</span>
-    <span class="conference-badge">IEEE CEC 2022, 2023</span>
-    <span class="conference-badge">FUZZ-IEEE 2022, 2023</span>
-    <span class="conference-badge">IJCNN 2022</span>
-    <span class="conference-badge">CCC 2022, 2023</span>
-    <span class="conference-badge">CAC 2022, 2023</span>
-    <span class="conference-badge">CPCC 2023</span>
-    <span class="conference-badge">CAA SAFEPROCESS 2023</span>
-    <span class="conference-badge">FASTA 2024</span>
-    <span class="conference-badge">ICAIS & ISAS 2024</span>
-    <span class="conference-badge">ASCC 2024</span>
-  </div>
-</div>
-
-<div class="service-card">
-  <h3 class="service-title">🌐 Social Services</h3>
-  <ul style="line-height: 2; font-size: 20px; color: #555;">
-    <li>Invited Session Organizer for <strong>ICAIS & ISAS 2024</strong></li>
-    <li>Co-Chair of <em>Learning-based Real-time Fault Diagnosis and Safety Control</em> Session in <strong>ICAIS & ISAS 2024</strong></li>
-  </ul>
-</div>
-
-<div class="service-card">
-  <h3 class="service-title">🎤 Talks and Presentations</h3>
-  <div class="talk-item">
-    <div class="talk-title">Real-time Safety Assessment of Dynamic Systems in Non-stationary Environments: A Review of Methods and Techniques</div>
-    <div class="talk-venue">CAA SAFEPROCESS 2023, Sept., Yibin, Sichuan, China</div>
-  </div>
-  <div class="talk-item">
-    <div class="talk-title">Real-time Safety Assessment of Dynamic Systems: Research Paradigms, Analysis, and Challenges</div>
-    <div class="talk-venue">ICAIS & ISAS 2024, May, Chongqing, China</div>
-  </div>
-  <div class="talk-item">
-    <div class="talk-title">Online Dynamic Semi-supervised Broad Learning System for Real-time Fault Diagnosis with Variable Working Conditions</div>
-    <div class="talk-venue">CPCC 2024, Jul., Sanya, Hainan, China</div>
-  </div>
-  <div class="talk-item">
-    <div class="talk-title">Real-time Safety Assessment of Dynamic Systems in Non-stationary Environments</div>
-    <div class="talk-venue">CAC 2025, Oct., Harbin, Heilongjiang, China</div>
-  </div>
-  <div class="talk-item">
-    <div class="talk-title">Real-time Safety Assessment of Deep-sea Manned Submersibles in Non-stationary Environments</div>
-    <div class="talk-venue">CAA SAFEPROCESS 2026, May, Taiyuan, Shanxi, China (Keynote)</div>
-  </div>
-</div>
-
-
-
-
-
-
-
-
+</section>
