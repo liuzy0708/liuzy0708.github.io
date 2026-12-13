@@ -43,17 +43,16 @@ layout: homepage
     </div>
 
     <div class="collab-callout">
-      <div class="collab-callout-icon">
-        <i class="fa-regular fa-handshake"></i>
+      <div class="collab-callout-icon" aria-hidden="true">
+        <i class="fa-regular fa-paper-plane"></i>
       </div>
-      <div class="collab-callout-text">
-        <strong>Open to Discussion &amp; Collaboration:</strong>
+      <p class="collab-callout-text">
         High-quality research thrives on open ideas and active exchange. Whether you are interested in discussing
         safety-critical dynamic systems, exploring interdisciplinary collaborations, or building upon our open-source
         benchmarks and toolkits, please feel free to reach out via
         <a href="mailto:liuzy21@mails.tsinghua.edu.cn">email</a>. I look forward to working together to make
         intelligent systems safer and better :)
-      </div>
+      </p>
     </div>
   </div>
 </section>

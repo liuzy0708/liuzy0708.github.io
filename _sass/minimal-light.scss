@@ -746,38 +746,67 @@ html[data-theme="dark"] .social-btn:hover {
 }
 
 .collab-callout {
-  margin-top: 20px;
-  padding: 14px 16px;
+  position: relative;
+  margin-top: 24px;
+  padding: 18px 22px;
   border-radius: var(--radius-md);
-  background: var(--surface-muted);
+  background: linear-gradient(135deg, var(--accent-soft) 0%, var(--surface-muted) 100%);
   border: 1px solid var(--border);
-  border-left: 3.5px solid var(--teal);
   display: flex;
   align-items: flex-start;
-  gap: 12px;
+  gap: 14px;
+  overflow: hidden;
+}
+
+.collab-callout::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 14px;
+  bottom: 14px;
+  width: 3px;
+  border-radius: 0 3px 3px 0;
+  background: linear-gradient(180deg, var(--accent) 0%, var(--accent-bright) 100%);
 }
 
 .collab-callout-icon {
-  width: 32px;
-  height: 32px;
-  border-radius: 9px;
-  background: var(--teal-soft);
-  color: var(--teal);
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--accent);
+  font-size: 13.5px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
-  margin-top: 2px;
+  margin-top: 3px;
+  box-shadow: var(--shadow-sm);
 }
 
 .collab-callout-text {
-  font-size: 15.5px;
-  line-height: 1.7;
+  margin: 0;
+  font-family: var(--font-bio);
+  font-size: 16.5px;
+  line-height: 1.76;
   color: var(--text-secondary);
 }
 
-.collab-callout-text strong {
-  color: var(--text);
+.collab-callout-text a {
+  color: var(--accent);
+  font-weight: 600;
+  padding: 1px 6px;
+  border-radius: 6px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  transition: background 0.18s ease, color 0.18s ease, border-color 0.18s ease;
+}
+
+.collab-callout-text a:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #ffffff;
 }
 
 /* =========================================================
