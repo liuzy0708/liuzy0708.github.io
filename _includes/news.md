@@ -6,6 +6,11 @@
   <div class="news-card">
     <ul class="news-list">
       <li>
+        <span class="news-date">2026.12</span>
+        <span class="news-tag tag-paper">Paper</span>
+        <span class="news-text"><strong>VLSA-RL</strong> was accepted by <a href="https://iclr.cc/Conferences/2027" target="_blank" rel="noopener"><strong>ICLR 2027</strong></a>.</span>
+      </li>
+      <li>
         <span class="news-date">2026.11</span>
         <span class="news-tag tag-milestone">Milestone</span>
         <span class="news-text">Google Scholar citations reached <strong>1,200+</strong>.</span>
@@ -50,13 +55,13 @@
         <span class="news-tag tag-award">Award</span>
         <span class="news-text">Awarded the <strong>Jiang Nanxiang Scholarship</strong> of Tsinghua University, and open-sourced the <strong>SafeLIBERO</strong> benchmark.</span>
       </li>
-      <li>
+
+      <!-- Collapsible earlier updates -->
+      <li class="news-extra is-hidden">
         <span class="news-date">2025.10</span>
         <span class="news-tag tag-award">Award</span>
         <span class="news-text">Received the <strong>National Scholarship</strong> of P. R. China for Graduate Students.</span>
       </li>
-
-      <!-- Collapsible earlier updates -->
       <li class="news-extra is-hidden">
         <span class="news-date">2025.09</span>
         <span class="news-tag tag-paper">Paper</span>
@@ -140,8 +145,8 @@
     </ul>
 
     <div class="expand-bar">
-      <button type="button" class="expand-btn" data-toggle-group="news-extra" data-label-more="Show earlier news (16)" data-label-less="Show fewer news">
-        <span>Show earlier news (16)</span>
+      <button type="button" class="expand-btn" data-toggle-group="news-extra" data-label-more="Show earlier news (17)" data-label-less="Show fewer news">
+        <span>Show earlier news (17)</span>
         <i class="fa-solid fa-chevron-down"></i>
       </button>
     </div>

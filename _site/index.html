@@ -401,6 +401,11 @@
   <div class="news-card">
     <ul class="news-list">
       <li>
+        <span class="news-date">2026.12</span>
+        <span class="news-tag tag-paper">Paper</span>
+        <span class="news-text"><strong>VLSA-RL</strong> was accepted by <a href="https://iclr.cc/Conferences/2027" target="_blank" rel="noopener"><strong>ICLR 2027</strong></a>.</span>
+      </li>
+      <li>
         <span class="news-date">2026.11</span>
         <span class="news-tag tag-milestone">Milestone</span>
         <span class="news-text">Google Scholar citations reached <strong>1,200+</strong>.</span>
@@ -445,13 +450,13 @@
         <span class="news-tag tag-award">Award</span>
         <span class="news-text">Awarded the <strong>Jiang Nanxiang Scholarship</strong> of Tsinghua University, and open-sourced the <strong>SafeLIBERO</strong> benchmark.</span>
       </li>
-      <li>
+
+      <!-- Collapsible earlier updates -->
+      <li class="news-extra is-hidden">
         <span class="news-date">2025.10</span>
         <span class="news-tag tag-award">Award</span>
         <span class="news-text">Received the <strong>National Scholarship</strong> of P. R. China for Graduate Students.</span>
       </li>
-
-      <!-- Collapsible earlier updates -->
       <li class="news-extra is-hidden">
         <span class="news-date">2025.09</span>
         <span class="news-tag tag-paper">Paper</span>
@@ -535,8 +540,8 @@
     </ul>
 
     <div class="expand-bar">
-      <button type="button" class="expand-btn" data-toggle-group="news-extra" data-label-more="Show earlier news (16)" data-label-less="Show fewer news">
-        <span>Show earlier news (16)</span>
+      <button type="button" class="expand-btn" data-toggle-group="news-extra" data-label-more="Show earlier news (17)" data-label-less="Show fewer news">
+        <span>Show earlier news (17)</span>
         <i class="fa-solid fa-chevron-down"></i>
       </button>
     </div>
@@ -571,6 +576,41 @@
     </div>
   </div>
 
+  <div class="pub-group" data-pub-group="pinned">
+    <ol class="pub-list">
+      <li class="pub-item" data-topics="control" data-selected="true" data-gs-id="" data-pub-type="inproceedings" data-title="VLSA-RL: Can a Small Residual Policy Enable Safety-Aware VLA Adaptation?" data-authors="Songqiao Hu#, Zeyi Liu#, Rui Wu, Jinjia Chen, HO WUN ZENG, Wei Geng, Yingjian Zhang, Xiao He" data-venue="International Conference on Learning Representations" data-year="2027" data-others="Accepted">
+        <div class="pub-main">
+          <div class="pub-thumb">
+            <img class="pub-media is-zoomable" src="./assets/img/pics/VLSA-RL.jpg" alt="VLSA-RL: Can a Small Residual Policy Enable Safety-Aware VLA Adaptation?" loading="lazy" />
+            <span class="venue-badge">ICLR 2027</span>
+          </div>
+          <div class="pub-info">
+            <div class="pub-title">
+              <a href="https://openreview.net/pdf?id=Qju89AVNrj" target="_blank" rel="noopener">VLSA-RL: Can a Small Residual Policy Enable Safety-Aware VLA Adaptation?</a>
+            </div>
+            <div class="pub-authors">Songqiao Hu#, <strong>Zeyi Liu</strong>#, Rui Wu, Jinjia Chen, HO WUN ZENG, Wei Geng, Yingjian Zhang, Xiao He</div>
+            <div class="pub-venue">
+              <em>International Conference on Learning Representations</em> <span class="pub-others">· Accepted</span>
+            </div>
+            <div class="pub-tags">
+            </div>
+            <div class="pub-actions">
+              <a class="action-btn" href="https://openreview.net/pdf?id=Qju89AVNrj" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> PDF</a>
+              <button type="button" class="action-btn bibtex-toggle"><i class="fa-solid fa-quote-right"></i> BibTeX</button>
+            </div>
+          </div>
+        </div>
+        <div class="bibtex-drawer" hidden="">
+          <div class="bibtex-drawer-head">
+            <span>BibTeX</span>
+            <button type="button" class="bibtex-copy-btn"><i class="fa-regular fa-copy"></i> Copy</button>
+          </div>
+          <pre class="bibtex-code"></pre>
+        </div>
+      </li>
+    </ol>
+  </div>
+
   <div class="pub-group" data-pub-group="preprint">
     <h3 class="pub-group-title">
       <span>Preprints</span>
@@ -582,7 +622,7 @@
         <div class="pub-main">
           <div class="pub-thumb">
             
-            <video class="pub-media" src="./assets/img/pics/HuCH01.mp4" preload="auto" autoplay="" muted="" loop="" playsinline=""></video>
+            <video class="pub-media" src="./assets/img/pics/HuCH01-preview.mp4" preload="auto" autoplay="" muted="" loop="" playsinline=""></video>
             
             <span class="venue-badge badge-preprint">arXiv</span>
           </div>
@@ -3510,6 +3550,6 @@
 
     <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-    <script src="./assets/js/main.js?v=1797163346"></script>
+    <script src="./assets/js/main.js?v=1797823222"></script>
   </body>
 </html>

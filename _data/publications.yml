@@ -11,7 +11,7 @@ Preprint:
     selected: true
     gs_id: nWoA1JPTheMC
     pdf: https://arxiv.org/pdf/2608.13284
-    image: ./assets/img/pics/HuCH01.mp4
+    image: ./assets/img/pics/HuCH01-preview.mp4
     others: Preprint, 2026
 
   - title: "SafeLink: Safety-critical control under dynamic and irregular unsafe regions"
@@ -453,6 +453,18 @@ Journal:
     others: vol. 555, pp. 85-103, 2021
 
 Conference:
+
+  - title: "VLSA-RL: Can a Small Residual Policy Enable Safety-Aware VLA Adaptation?"
+    authors: Songqiao Hu#, <strong>Zeyi Liu</strong>#, Rui Wu, Jinjia Chen, HO WUN ZENG, Wei Geng, Yingjian Zhang, Xiao He
+    conference_short: ICLR 2027
+    conference: "International Conference on Learning Representations"
+    year: 2027
+    topics: [control]
+    selected: true
+    pinned: true
+    pdf: https://openreview.net/pdf?id=Qju89AVNrj
+    image: ./assets/img/pics/VLSA-RL.jpg
+    others: Accepted
 
   - title: "Towards Next-Generation Intelligent Maintenance: Collaborative Fusion of Large and Small Models"
     authors: Xiaoyi Yuan, Qiming Huang, Mingqing Guo, Huiming Ma, Ming Xu, <strong>Zeyi Liu</strong>, Xiao He

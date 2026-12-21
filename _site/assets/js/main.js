@@ -177,11 +177,13 @@
         currentFilter === 'all' ||
         (currentFilter === 'selected' ? isSelected : topics.indexOf(currentFilter) !== -1);
 
+      var badge = item.querySelector('.venue-badge');
       var haystack = (
         (item.getAttribute('data-title') || '') + ' ' +
         (item.getAttribute('data-authors') || '') + ' ' +
         (item.getAttribute('data-venue') || '') + ' ' +
-        (item.getAttribute('data-year') || '')
+        (item.getAttribute('data-year') || '') + ' ' +
+        (badge ? badge.textContent : '')
       ).toLowerCase();
 
       var matchesQuery = !query || haystack.indexOf(query) !== -1;

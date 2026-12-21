@@ -1,0 +1,69 @@
+<li class="pub-item"
+    data-topics="{{ link.topics | join: ',' }}"
+    data-selected="{{ link.selected | default: false }}"
+    data-gs-id="{{ link.gs_id }}"
+    data-pub-type="inproceedings"
+    data-title="{{ link.title | escape }}"
+    data-authors="{{ link.authors | strip_html | escape }}"
+    data-venue="{{ link.conference | escape }}"
+    data-year="{{ link.year }}"
+    data-others="{{ link.others | escape }}">
+  <div class="pub-main">
+    <div class="pub-thumb">
+      {% if link.image contains '.mp4' %}
+      <video class="pub-media" src="{{ link.image }}"{% if link.poster %} poster="{{ link.poster }}"{% endif %} preload="auto" autoplay muted loop playsinline></video>
+      {% else %}
+      <img class="pub-media is-zoomable" src="{{ link.image }}" alt="{{ link.title | escape }}" loading="lazy" />
+      {% endif %}
+      <span class="venue-badge{% unless link.pinned %} badge-conf{% endunless %}">{{ link.conference_short }}</span>
+    </div>
+    <div class="pub-info">
+      <div class="pub-title">
+        {% if link.pdf %}
+        <a href="{{ link.pdf }}" target="_blank" rel="noopener">{{ link.title }}</a>
+        {% elsif link.page %}
+        <a href="{{ link.page }}" target="_blank" rel="noopener">{{ link.title }}</a>
+        {% else %}
+        <span>{{ link.title }}</span>
+        {% endif %}
+      </div>
+      <div class="pub-authors">{{ link.authors }}</div>
+      <div class="pub-venue">
+        <em>{{ link.conference }}</em>{% if link.others %} <span class="pub-others">· {{ link.others }}</span>{% endif %}
+      </div>
+      <div class="pub-tags">
+        {% if link.notes %}
+          {% assign note_items = link.notes | split: "," %}
+          {% for note in note_items %}
+            {% assign clean_note = note | strip %}
+            {% if clean_note != "" %}
+            <span class="meta-pill{% if clean_note contains 'CCF-A' or clean_note contains 'CAA-A+' %} pill-top{% elsif clean_note contains 'Best Paper' or clean_note contains 'Nomination' %} pill-award{% elsif clean_note contains 'Survey' or clean_note contains 'Data Article' %} pill-type{% endif %}">{{ clean_note }}</span>
+            {% endif %}
+          {% endfor %}
+        {% endif %}
+        {% if link.gs_id %}
+        <span class="meta-pill pill-cite is-empty" data-cite-for="{{ link.gs_id }}"></span>
+        {% endif %}
+      </div>
+      <div class="pub-actions">
+        {% if link.pdf %}
+        <a class="action-btn" href="{{ link.pdf }}" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> PDF</a>
+        {% endif %}
+        {% if link.page %}
+        <a class="action-btn" href="{{ link.page }}" target="_blank" rel="noopener"><i class="fa-solid fa-globe"></i> Project</a>
+        {% endif %}
+        {% if link.code %}
+        <a class="action-btn" href="{{ link.code }}" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Code</a>
+        {% endif %}
+        <button type="button" class="action-btn bibtex-toggle"><i class="fa-solid fa-quote-right"></i> BibTeX</button>
+      </div>
+    </div>
+  </div>
+  <div class="bibtex-drawer" hidden>
+    <div class="bibtex-drawer-head">
+      <span>BibTeX</span>
+      <button type="button" class="bibtex-copy-btn"><i class="fa-regular fa-copy"></i> Copy</button>
+    </div>
+    <pre class="bibtex-code"></pre>
+  </div>
+</li>
