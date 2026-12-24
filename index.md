@@ -50,7 +50,7 @@ layout: homepage
         High-quality research thrives on open ideas and active exchange. Whether you are interested in discussing
         safety-critical dynamic systems, exploring interdisciplinary collaborations, or building upon our open-source
         benchmarks and toolkits, please feel free to reach out via
-        <a href="mailto:liuzy21@mails.tsinghua.edu.cn">email</a>. I look forward to working together to make
+        <a href="mailto:{{ site.email }}">email</a>. I look forward to working together to make
         intelligent systems safer and better :)
       </p>
     </div>

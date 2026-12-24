@@ -5,7 +5,7 @@ department: Department of Automation
 affiliation: Tsinghua University
 affiliation_link: https://www.tsinghua.edu.cn
 affiliation_logo: ./assets/img/logo.svg
-email: liuzy21@mails.tsinghua.edu.cn
+email: liuzy21@tsinghua.org.cn
 location: Beijing, China
 
 # Search Engine Optimization (SEO)
@@ -29,7 +29,6 @@ favicon_dark: ./assets/img/logo_yuan.svg
 
 # Footnotes
 footnote: Open to academic discussions and research collaborations — feel free to reach out.
-footnote_link: mailto:liuzy21@mails.tsinghua.edu.cn
 
 # The following files will be removed from the generated website.
 exclude:
