@@ -18,8 +18,8 @@ layout: homepage
         <strong>Tsinghua University</strong> in December 2026, under the supervision of
         Prof. <a href="https://www.au.tsinghua.edu.cn/info/1092/1527.htm" target="_blank" rel="noopener">Xiao He</a>
         and Prof. <a href="https://www.au.tsinghua.edu.cn/info/1110/1582.htm" target="_blank" rel="noopener">Donghua Zhou</a>
-        at the <em>Research Center of Safety Control Technology</em>, where I now continue my research as a
-        <strong>Shuimu Tsinghua Scholar (Postdoctoral Fellow)</strong>. Prior to this, I received my B.E. degree in
+        at the <em>Research Center of Safety Control Technology</em>, where I now continue my research as an
+        <strong>Assistant Research Fellow (Shuimu Tsinghua Scholar)</strong>. Prior to this, I received my B.E. degree in
         Computer Science and Technology from Southwest University, and worked as a research assistant in the
         Laboratory of Information Fusion and Intelligent Science at the University of Electronic Science and
         Technology of China with Prof. Yong Deng.

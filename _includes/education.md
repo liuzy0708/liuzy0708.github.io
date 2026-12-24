@@ -9,7 +9,7 @@
       <div class="exp-card">
         <div class="exp-top">
           <div>
-            <h3 class="exp-role">Postdoctoral Fellow (Shuimu Tsinghua Scholar)</h3>
+            <h3 class="exp-role">Assistant Research Fellow (Shuimu Tsinghua Scholar)</h3>
             <p class="exp-org">Department of Automation, Tsinghua University</p>
           </div>
           <span class="exp-date">2026.12 – Present</span>
