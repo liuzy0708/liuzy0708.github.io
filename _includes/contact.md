@@ -10,8 +10,8 @@
         <div>
           <div class="contact-label">Email</div>
           <div class="contact-value">
-            <a href="mailto:liuzy21@mails.tsinghua.edu.cn" class="mono-link">liuzy21@mails.tsinghua.edu.cn</a>
-            <button type="button" class="inline-copy-btn" data-copy-email="liuzy21@mails.tsinghua.edu.cn" title="Copy email">
+            <a href="mailto:{{ site.email }}" class="mono-link">{{ site.email }}</a>
+            <button type="button" class="inline-copy-btn" data-copy-email="{{ site.email }}" title="Copy email">
               <i class="fa-regular fa-copy"></i> Copy
             </button>
           </div>
