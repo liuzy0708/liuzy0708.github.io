@@ -7,6 +7,11 @@
     <ul class="news-list">
       <li>
         <span class="news-date">2026.12</span>
+        <span class="news-tag tag-milestone">Milestone</span>
+        <span class="news-text">I earned my <strong>Ph.D. in Control Science and Engineering</strong> from <strong>Tsinghua University</strong>.</span>
+      </li>
+      <li>
+        <span class="news-date">2026.12</span>
         <span class="news-tag tag-paper">Paper</span>
         <span class="news-text"><strong>VLSA-RL</strong> was accepted by <a href="https://iclr.cc/Conferences/2027" target="_blank" rel="noopener"><strong>ICLR 2027</strong></a>.</span>
       </li>
@@ -50,13 +55,13 @@
         <span class="news-tag tag-oss">Open Source</span>
         <span class="news-text">Officially open-sourced the <strong>InspecSafe-V1</strong> and <strong>MCC5-THU Motor</strong> benchmark datasets.</span>
       </li>
-      <li>
+
+      <!-- Collapsible earlier updates -->
+      <li class="news-extra is-hidden">
         <span class="news-date">2025.12</span>
         <span class="news-tag tag-award">Award</span>
         <span class="news-text">Awarded the <strong>Jiang Nanxiang Scholarship</strong> of Tsinghua University, and open-sourced the <strong>SafeLIBERO</strong> benchmark.</span>
       </li>
-
-      <!-- Collapsible earlier updates -->
       <li class="news-extra is-hidden">
         <span class="news-date">2025.10</span>
         <span class="news-tag tag-award">Award</span>
@@ -145,8 +150,8 @@
     </ul>
 
     <div class="expand-bar">
-      <button type="button" class="expand-btn" data-toggle-group="news-extra" data-label-more="Show earlier news (17)" data-label-less="Show fewer news">
-        <span>Show earlier news (17)</span>
+      <button type="button" class="expand-btn" data-toggle-group="news-extra" data-label-more="Show earlier news (18)" data-label-less="Show fewer news">
+        <span>Show earlier news (18)</span>
         <i class="fa-solid fa-chevron-down"></i>
       </button>
     </div>
