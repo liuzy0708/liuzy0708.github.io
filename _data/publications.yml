@@ -29,6 +29,16 @@ Preprint:
 
 Journal:
 
+  - title: "Model Explanation-guided Ensemble Broad Learning System With Applications to Real-time Safety Assessment in Non-stationary Environments"
+    authors: <strong>Zeyi Liu</strong>, Songqiao Hu, Xiao He, João Gama
+    conference_short: IEEE TCYB
+    conference: "IEEE Transactions on Cybernetics"
+    year: 2026
+    topics: [rtsa]
+    notes: ME2BLS
+    image: ./assets/img/pics/LiuZY12.png
+    others: Accepted, 2026
+
   - title: "Latency-Aware Adaptive Learning for Nonstationary Data Streams: Coordinating Concept Drift and Delayed Supervision"
     authors: <strong>Zeyi Liu</strong>, Zidong Wang, Songqiao Hu, Xiao He, Xuelong Li
     conference_short: IEEE TPAMI
@@ -58,21 +68,6 @@ Journal:
     image: ./assets/img/pics/InspecSafe-work.mp4
     poster: ./assets/img/pics/InspecSafe-work.png
     others: vol. 13, no. 1198, 2026
-
-  - title: "VLSA: Vision-Language-Action Models with Plug-and-Play Safety Constraint Layer"
-    authors: Songqiao Hu#, <strong>Zeyi Liu</strong>#, Shuang Liu, Jun Cen, Zihan Meng, Shihefeng Wang, Xiang Li, Xiao He
-    conference_short: IROS 2026
-    conference: "IEEE/RSJ International Conference on Intelligent Robots and Systems"
-    year: 2026
-    topics: [control]
-    selected: true
-    gs_id: i_7YvbSbtFEC
-    pdf: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11777618
-    page: https://vlsa-aegis.github.io
-    code: https://github.com/THU-RCSCT/vlsa-aegis
-    image: ./assets/img/pics/AEGIS.mp4
-    poster: ./assets/img/pics/AEGIS.png
-    others: Article In Press, 2026
 
   - title: "Dual-stage Dynamic Adaptation for Fault Diagnosis With Time-varying Operating Conditions"
     authors: Shijin Chen#, <strong>Zeyi Liu</strong>#, Chenyang Li#, Dongliang Zou, Xiao He, Donghua Zhou
@@ -461,10 +456,24 @@ Conference:
     year: 2027
     topics: [control]
     selected: true
-    pinned: true
     pdf: https://openreview.net/pdf?id=Qju89AVNrj
     image: ./assets/img/pics/VLSA-RL.jpg
     others: Accepted
+
+  - title: "VLSA: Vision-Language-Action Models with Plug-and-Play Safety Constraint Layer"
+    authors: Songqiao Hu#, <strong>Zeyi Liu</strong>#, Shuang Liu, Jun Cen, Zihan Meng, Shihefeng Wang, Xiang Li, Xiao He
+    conference_short: IROS 2026
+    conference: "IEEE/RSJ International Conference on Intelligent Robots and Systems"
+    year: 2026
+    topics: [control]
+    selected: true
+    gs_id: i_7YvbSbtFEC
+    pdf: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11777618
+    page: https://vlsa-aegis.github.io
+    code: https://github.com/THU-RCSCT/vlsa-aegis
+    image: ./assets/img/pics/AEGIS.mp4
+    poster: ./assets/img/pics/AEGIS.png
+    others: Article In Press, 2026
 
   - title: "Towards Next-Generation Intelligent Maintenance: Collaborative Fusion of Large and Small Models"
     authors: Xiaoyi Yuan, Qiming Huang, Mingqing Guo, Huiming Ma, Ming Xu, <strong>Zeyi Liu</strong>, Xiao He

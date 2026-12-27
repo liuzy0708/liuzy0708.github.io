@@ -7,12 +7,13 @@
     <div class="honor-panel">
       <h3 class="panel-title"><i class="fa-solid fa-trophy"></i> Major Awards</h3>
       <ul class="honor-list">
+        <li><span class="honor-year">2026</span><span><strong>Outstanding Graduate</strong> of Beijing</span></li>
         <li><span class="honor-year">2026</span><span><strong>Beijing Kirin Science and Technology Award</strong></span></li>
         <li><span class="honor-year">2025</span><span>The 51st International Exhibition of Inventions Geneva — <strong>Silver Medal</strong></span></li>
         <li><span class="honor-year">2025</span><span>Finalist of <strong>Fang Chong-Zhi Best Paper Award</strong> (CAA SAFEPROCESS 2025)</span></li>
         <li><span class="honor-year">2023</span><span><strong>Outstanding Doctoral Candidate</strong> of Beijing Association of Automation</span></li>
-        <li><span class="honor-year">2021</span><span><strong>Outstanding Graduates</strong> of Colleges and Universities in Chongqing</span></li>
-        <li><span class="honor-year">2021</span><span><strong>Outstanding Graduates</strong> of Southwest University</span></li>
+        <li><span class="honor-year">2021</span><span><strong>Outstanding Graduate</strong> of Chongqing</span></li>
+        <li><span class="honor-year">2021</span><span><strong>Outstanding Graduate</strong> of Southwest University</span></li>
         <li class="honor-award-extra is-hidden"><span class="honor-year">2020</span><span>2019–2020 Academic Year <strong>Outstanding Student Model</strong> of Southwest University</span></li>
         <li class="honor-award-extra is-hidden"><span class="honor-year">2020</span><span><strong>Merit Student Award</strong> of Southwest University</span></li>
         <li class="honor-award-extra is-hidden"><span class="honor-year">2020</span><span><strong>Academic Technology Award</strong> of Southwest University</span></li>

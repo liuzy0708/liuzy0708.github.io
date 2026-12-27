@@ -7,6 +7,11 @@
     <ul class="news-list">
       <li>
         <span class="news-date">2026.12</span>
+        <span class="news-tag tag-paper">Paper</span>
+        <span class="news-text"><strong>ME2BLS</strong> was accepted by <a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6221036" target="_blank" rel="noopener"><strong>IEEE TCYB</strong></a>.</span>
+      </li>
+      <li>
+        <span class="news-date">2026.12</span>
         <span class="news-tag tag-milestone">Milestone</span>
         <span class="news-text">I earned my <strong>Ph.D. in Control Science and Engineering</strong> from <strong>Tsinghua University</strong>.</span>
       </li>

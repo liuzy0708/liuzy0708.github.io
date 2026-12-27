@@ -5,6 +5,7 @@
 
   <div class="resource-grid">
     {% for item in site.data.resources.main %}
+    {% if item.hidden %}{% continue %}{% endif %}
     <article class="resource-card">
       <div class="resource-thumb">
         <img class="is-zoomable" src="{{ item.image }}" alt="{{ item.title | escape }}" loading="lazy" />

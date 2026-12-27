@@ -123,7 +123,20 @@
       <span class="group-line"></span>
     </h3>
     <ol class="pub-list">
-      {% for link in site.data.publications.Journal %}
+      {% assign journals = site.data.publications.Journal %}
+      {% assign conferences = site.data.publications.Conference %}
+      {% assign years = journals | concat: conferences | map: "year" | uniq | sort | reverse %}
+      {% for year in years %}
+      {% comment %}Within each year, show selected conferences first, then journals and remaining conferences in source order.{% endcomment %}
+      {% assign year_conferences = conferences | where: "year", year %}
+      {% for link in year_conferences %}
+      {% if link.selected and link.pinned != true %}
+      {% include conference-paper.html %}
+      {% endif %}
+      {% endfor %}
+
+      {% assign year_journals = journals | where: "year", year %}
+      {% for link in year_journals %}
       <li class="pub-item"
           data-topics="{{ link.topics | join: ',' }}"
           data-selected="{{ link.selected | default: false }}"
@@ -195,9 +208,10 @@
       </li>
       {% endfor %}
 
-      {% for link in site.data.publications.Conference %}
-      {% if link.pinned %}{% continue %}{% endif %}
+      {% for link in year_conferences %}
+      {% if link.pinned or link.selected %}{% continue %}{% endif %}
       {% include conference-paper.html %}
+      {% endfor %}
       {% endfor %}
     </ol>
   </div>

@@ -64,6 +64,7 @@ main:
     year: 2024
 
   - title: "Deep-Sea Manned Submersible Datasets"
+    hidden: true
     authors: THU-FDD Research Group
     category: dataset
     conference_short: DATASET
